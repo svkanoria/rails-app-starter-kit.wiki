@@ -17,7 +17,7 @@ We've not only provided the plugin as a standard feature, but also integrated it
 
 ## Setup and Usage
 
-Assuming that you already have a Rails model and controller, you would ideally need the data table functionality in the controller's index action and its corresponding Angular (not Rails; this is a single page application!) view. For the purposes of this discussion, let's say you have a User model and UserController controller.
+Assuming that you already have a Rails model and controller, you would ideally need the data table functionality in the controller's index action and its corresponding Angular view (not Rails view; this is a single page application!). For the purposes of this discussion, let's say you have a User model and UsersController controller.
 
 **Step 1**  
 In your Rails controller's index action, you need to do the following at a minimum:
@@ -40,3 +40,5 @@ Thats it! Once you set up the view and point the data table to this endpoint, th
     end
 
 Note the DT_RowId attribute - this is important. The other fields (id, email, created, confirmed_at) will of course be as per the requirements of your data table.
+
+**Step 2**
