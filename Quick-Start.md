@@ -1,32 +1,71 @@
 # Quick Start
 
-Pre-requisites: You must have Node, Bower and Ruby installed.
+**Pre-requisites:** You must have Node, Bower and Ruby installed.
+
+If you already have these installed, you'll have this starter kit running in mere minutes.
+
+## Setting Up
 
 1. Download or clone this repo
 1. Run the following command in the application's root directory:
 
-    $ bundle install
+        $ bundle install
 
    This should set up all the gems required. Note: Installing the pg gem can be
    a pain. See http://stackoverflow.com/questions/19262312/installing-pg-gem-failure-to-build-native-extension
    for help.
 
-1. Create two databases named as follows, or edit /config/database.yml to suit
+1. Create two databases named as follows, or edit [/config/database.yml](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/database.yml) to suit
    your needs, and then create the appropriate databases:
    * rails-app-starter-kit_development (for developing)
    * rails-app-starter-kit_test (for testing)
 
-   Also change the production database details, either now, or before you wish
-   to push your app to production. If you use Heroku, these details will be
-   overridden anyway, but its still good to change them, for completeness.
+   Also change the production database details, either now, or before you wish to push your app to production. If you use Heroku, these details will be overridden anyway, but its still good to change them, for completeness.
 
 1. Run the following command:
 
         $ rake db:migrate
 
-   This will set up the required tables in the database. If a rake version
-   mismatch throws up an error, run the command (and all future rake commands)
-   in the bundler's context as follows: `bundle exec rake db:migrate`.
+   This will set up the required tables in the database. If a rake version mismatch throws up an error, run the command (and all future rake commands) in the bundler's context as follows: `bundle exec rake db:migrate`.
 
-1. Change the session key in /config/initializers/session_store.rb to suit your
+1. Change the session key in [/config/initializers/session_store.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/initializers/session_store.rb) to suit your
    application.
+
+1. Run the Rails console, and create an admin user as follows:
+
+        > u = User.new email: 'some@email.com', password: 'somepassword'
+        > u.add_role :admin
+        > u.skip_confirmation!
+        > u.save!
+
+   For the moment you need to create the admin user manually. However, we will be providing some seed data soon, which will include an admin user.
+
+## Running the App (RubyMine)
+
+This section only applies if you are using RubyMine. If you are directly using foreman, feel free to skip it.
+
+Since we maintain a Procfile for declaratively running the app, we need to set up RubyMine to use this Procfile, by creating a custom run/debug configuration. The default RubyMine configuration does not pick up the Procfile.
+
+1. Install the 'foreman' gem:
+
+        $ gem install foreman
+
+   Note that if you have Heroku toolbelt installed, it is likely that foreman was installed with it. Even if this is the case, some older versions of foreman throw an error when loading the application's YAML config files. In this case, get the latest version of foreman by doing the following:
+
+        $ gem uninstall foreman
+        $ gem install foreman
+
+1. Set up a RubyMine run/debug configuration as follows:
+   1. Click on Run > Edit Configurations
+   1. Click on the '+' button, then select 'Gem Command'
+   1. Enter the following: Name: Foreman, Gem name = foreman, Executable name = foreman, Arguments = start
+
+   As tested on RubyMine 7.1.3, this configuration works for both running and debugging. Be sure to set all environment variables on this configuration, NOT the default ones. Also set the environment variables on the 'Rails console: xxx' configuration, for the Rails console to work correctly! 
+
+   Running/Debugging via this configuration will start up both the web and worker (for background jobs) processes.
+
+1. Run the app!
+
+## What next?
+
+Enable the starter kit's more advanced features (emails, attachments, third-party authentication etc.) by providing some additional configuration (coming soon. For the time being, see the [README](https://github.com/svkanoria/rails-app-starter-kit/blob/master/README.rdoc#setting-up)).
