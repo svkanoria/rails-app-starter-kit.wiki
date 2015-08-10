@@ -68,4 +68,4 @@ Since we maintain a Procfile for declaratively running the app, we need to set u
 
 ## What next?
 
-Enable the starter kit's more advanced features (emails, attachments, third-party authentication etc.) by providing some additional configuration (coming soon. For the time being, see the [README](https://github.com/svkanoria/rails-app-starter-kit/blob/master/README.rdoc#setting-up)).
+Enable the starter kit's more advanced features such as emails, attachments, third-party authentication and more, by providing some additional configuration (coming soon; for the time being, see the [README](https://github.com/svkanoria/rails-app-starter-kit/blob/master/README.rdoc#setting-up)).
