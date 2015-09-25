@@ -38,3 +38,12 @@ It also declares a [`query-builder`](https://github.com/svkanoria/rails-app-star
 
 The values supplied to the attributes of these elements come from the controller powering this view (see next).
 
+#### The Angular Controller
+
+The Angular controller that powers the view is located at [/app/assets/javascripts/admin/angular/controllers/users_ctrl.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/angular/controllers/users_ctrl.js). The values to be passed to the directives above are defined in `$scope.actionIndex`. The code is well commented, and in conjunction with the documentation for the `data-table` and `query-builder` directives, and the jQuery DataTables library (see links above), should be enough to illustrate the following:
+
+* How to wire up a data table
+* How to custom render columns in a data table
+* How to wire up a query builder, and link it to the data table
+* How to enable multi-row selection, and build operations
+* How to set up manually set up single row operations (the `data-table` directive also declaratively supports single row operations, which is discussed below)
