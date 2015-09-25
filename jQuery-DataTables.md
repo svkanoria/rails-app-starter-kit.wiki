@@ -57,3 +57,17 @@ For declarative single row operations in action, see the following:
 * [/app/assets/javascripts/admin/angular/controllers/posts_ctrl.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/angular/controllers/posts_ctrl.js)
 
 In particular, look for code containing `$scope.dataTableRowOps` and `row-ops=...`.
+
+#### The Rails Controller
+
+* Handles fetch/search/sort requests from the data table
+* Located at [/app/controllers/admin/users_controller.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/admin/users_controller.rb)
+
+The `index` action caters to requests from the data table, and makes use of two Ruby classes that do most of the  grunt work:
+* [`DataTableAdapter`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/data_table_adapter.rb) for parsing data table queries and generating final results
+* [`QueryBuilder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/query_builder.rb) for parsing the advanced filtering criteria and generating filtered results, which are then passed on to `DataTableAdapter` for further processing
+
+The documentation in the controller code, as well as the two classes above is more than sufficient to illustrate the following:
+* How to parse the filtering criteria and generate filtered results
+* How to generate a final result that can be sent back (as appropriate JSON) to the data table
+* How to augment `QueryBuilder` with a custom filter when the built-in ones don't suffice
