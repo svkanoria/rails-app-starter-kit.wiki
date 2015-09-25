@@ -18,9 +18,9 @@ We've not only provided the plugin as a standard feature, but also integrated it
 ## Setup and Usage
 
 Lets say you want to display a data table of users. You'll need:
-* An Angular view to display the table
+* An Angular view to display the table (with paging, filtering & sorting)
 * An Angular controller powering the view
-* A Rails controller to handle fetch/search/sort requests from the data table
+* A Rails controller to handle page/filter/sort requests from the data table
 * A Rails view to render the Rails controller result into data table friendly JSON
 * A Rails User model
 
@@ -35,7 +35,7 @@ We'll tackle the Angular code first, and then the Rails code, by showing exactly
 
 It declares a `table` element that is powered by the [`datatable`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/data_table.js) directive. Various attributes on the element set up functionality such as multi-row selection and bulk operations. The 'responsive' class makes the table responsive.
 
-It also declares a [`query-builder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/query_builder/directives/query_builder_directive.js) element that sets up advanced filtering for the data table.
+It also declares a [`query-builder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/query_builder/directives/query_builder_directive.js) element that is linked to the data table to provide multi-condition filtering.
 
 The values supplied to the attributes of these elements come from the controller powering this view (see next).
 
@@ -60,24 +60,24 @@ In particular, look for code containing `$scope.dataTableRowOps` and `row-ops=..
 
 #### The Rails Controller
 
-* Handles fetch/search/sort requests from the data table
+* Handles page/filter/sort requests from the data table
 * Located at [/app/controllers/admin/users_controller.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/admin/users_controller.rb)
 
 The `index` action caters to requests from the data table, and makes use of two Ruby classes that do most of the  grunt work:
-* [`DataTableAdapter`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/data_table_adapter.rb) for parsing data table queries and generating final results
-* [`QueryBuilder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/query_builder.rb) for parsing the advanced filtering criteria and generating filtered results, which are then passed on to `DataTableAdapter` for further processing
+* [`DataTableAdapter`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/data_table_adapter.rb) for parsing data table requests and generating final results
+* [`QueryBuilder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/query_builder.rb) for parsing the filtering portion of the data table request and generating filtered results, which are then passed on to `DataTableAdapter` for further processing
 
 Although these two classes handle several use cases out of the box, they can be customized if required. For example:
 
-`DataTableAdapter` normally fetches only those columns from the database that are requested by the UI (for efficiency), but can be customized on-the-fly to fetch extra columns, or exclude some UI requested columns that do not map to database columns. See an example in [AttachmentsController](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/attachments_controller.rb), in the `index` action.
+`DataTableAdapter` normally fetches only those columns from the database that are requested by the UI (for efficiency), but can be customized on-the-fly to fetch extra columns, or exclude some data table columns that do not map to database columns. See an example in [AttachmentsController](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/attachments_controller.rb), in the `index` action.
 
-`QueryBuilder` too tries to map UI requested columns to database columns, and supports many operators out of the box. However, it can be customized to handle cases where a UI column does not exist in the database, or the UI provides a custom operator. Look for this snippet, and in particular the `|filter, query|...` block:
+`QueryBuilder` too tries to map UI requested columns to database columns, and supports many operators out of the box. However, it can be customized on-the-fly to handle cases where a UI column does not exist in the database, or the UI provides a custom operator. Look for this snippet, and in particular the `|filter, query|...` block:
 
         users_filter = QueryBuilder.new(User, params[:filters]) {
             |filter, query| build_custom_logic(filter, query) }
 
 The documentation in the controller code, as well as the two classes above is more than sufficient to illustrate the following:
-* How to parse the filtering criteria and generate filtered results
+* How to parse the filtering portion of the data table request and generate filtered results
 * How to generate a final result that can be sent back (as appropriate JSON) to the data table
 * How to customize `DataTableAdapter`
 * How to augment `QueryBuilder` with a custom filter when the built-in ones don't suffice
