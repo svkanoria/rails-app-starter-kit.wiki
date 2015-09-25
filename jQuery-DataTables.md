@@ -67,6 +67,15 @@ The `index` action caters to requests from the data table, and makes use of two 
 * [`DataTableAdapter`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/data_table_adapter.rb) for parsing data table queries and generating final results
 * [`QueryBuilder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/query_builder.rb) for parsing the advanced filtering criteria and generating filtered results, which are then passed on to `DataTableAdapter` for further processing
 
+Although these two classes handle several use cases out of the box, they can be customized if required. For example:
+
+`DataTableAdapter` normally fetches only those columns from the database that are requested by the UI (for efficiency), but can be customized on-the-fly to fetch extra columns, or exclude some UI requested columns that do not map to database columns. See an example in [AttachmentsController](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/attachments_controller.rb), in the `index` action.
+
+`QueryBuilder` too tries to map UI requested columns to database columns, and supports many operators out of the box. However, it can be customized to handle cases where a UI column does not exist in the database, or the UI provides a custom operator. Look for this snippet, and in particular the `|filter, query|...` block:
+
+        users_filter = QueryBuilder.new(User, params[:filters]) {
+            |filter, query| build_custom_logic(filter, query) }
+
 The documentation in the controller code, as well as the two classes above is more than sufficient to illustrate the following:
 * How to parse the filtering criteria and generate filtered results
 * How to generate a final result that can be sent back (as appropriate JSON) to the data table
