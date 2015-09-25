@@ -30,7 +30,8 @@ We'll tackle the Angular code first, and then the Rails code, by showing exactly
 
 #### The Angular View
 
-The Angular view that displays the data table is located at [/app/assets/javascripts/templates/admin/controllers/users/index.html](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/index.html).
+* Displays the data table 
+* Located at [/app/assets/javascripts/templates/admin/controllers/users/index.html](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/index.html).
 
 It declares a `table` element that is powered by the [`datatable`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/data_table.js) directive. Various attributes on the element set up functionality such as multi-row selection and bulk operations. The 'responsive' class makes the table responsive.
 
@@ -40,7 +41,10 @@ The values supplied to the attributes of these elements come from the controller
 
 #### The Angular Controller
 
-The Angular controller that powers the view is located at [/app/assets/javascripts/admin/angular/controllers/users_ctrl.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/angular/controllers/users_ctrl.js). The values to be passed to the directives above are defined in `$scope.actionIndex`. The code is well commented, and in conjunction with the documentation for the `data-table` and `query-builder` directives, and the jQuery DataTables library (see links above), should be enough to illustrate the following:
+* Powers the Angular view
+* Located at [/app/assets/javascripts/admin/angular/controllers/users_ctrl.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/angular/controllers/users_ctrl.js)
+
+The values to be passed to the directives above are defined in `$scope.actionIndex`. The code is well commented, and in conjunction with the documentation for the `data-table` and `query-builder` directives, and the jQuery DataTables library (see links above), should be enough to illustrate the following:
 
 * How to wire up a data table
 * How to custom render columns in a data table
