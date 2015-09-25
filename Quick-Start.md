@@ -1,6 +1,6 @@
 # Quick Start
 
-**Pre-requisites:** You must have Node, Bower and Ruby installed.
+**Pre-requisites:** You must have Node, Bower and Ruby (2.2.x) installed.
 
 If you already have these installed, you'll have this starter kit running in mere minutes.
 
