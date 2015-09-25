@@ -79,4 +79,12 @@ Although these two classes handle several use cases out of the box, they can be 
 The documentation in the controller code, as well as the two classes above is more than sufficient to illustrate the following:
 * How to parse the filtering criteria and generate filtered results
 * How to generate a final result that can be sent back (as appropriate JSON) to the data table
+* How to customize `DataTableAdapter`
 * How to augment `QueryBuilder` with a custom filter when the built-in ones don't suffice
+
+#### The Rails View
+
+* Renders the Rails controller result into data table friendly JSON
+* Located at [/app/views/admin/users/index.json.jbuilder](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/views/admin/users/index.json.jbuilder)
+
+Note the `json.DT_RowId user.id` line. This is important for jQuery DataTables, to give each row a unique and known id.
