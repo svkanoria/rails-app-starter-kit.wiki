@@ -28,13 +28,13 @@ We'll tackle the Angular code first, and then the Rails code, by showing exactly
 
 ### Angular Code
 
-1. The Angular view
+#### The Angular View
 
-   The Angular view that displays the data table is located at [/app/assets/javascripts/templates/admin/controllers/users/index.html](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/index.html).
+The Angular view that displays the data table is located at [/app/assets/javascripts/templates/admin/controllers/users/index.html](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/index.html).
 
-   It declares a `table` element that is powered by the [`datatable`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/data_table.js) directive. Various attributes on the element set up functionality such as multi-row selection and bulk operations. The 'responsive' class makes the table responsive.
+It declares a `table` element that is powered by the [`datatable`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/data_table.js) directive. Various attributes on the element set up functionality such as multi-row selection and bulk operations. The 'responsive' class makes the table responsive.
 
-   It also declares a `query-builder` element that sets up advanced querying functionality working in conjunction with the data table.
+It also declares a [`query-builder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/query_builder/directives/query_builder_directive.js) element that sets up advanced filtering for the data table.
 
-   The values supplied to the attributes of these elements come from the controller powering this view (see next).
+The values supplied to the attributes of these elements come from the controller powering this view (see next).
 
