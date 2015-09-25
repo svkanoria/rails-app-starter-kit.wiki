@@ -49,7 +49,7 @@ The values to be passed to the directives above are defined in `$scope.actionInd
 * How to wire up a data table
 * How to custom render columns in a data table
 * How to wire up a query builder, and link it to the data table
-* How to enable multi-row selection, and build operations
+* How to enable multi-row selection and bulk operations
 * How to set up manually set up single row operations (the `data-table` directive also declaratively supports single row operations, which is discussed below)
 
 For declarative single row operations in action, see the following:
