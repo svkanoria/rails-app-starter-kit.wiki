@@ -24,8 +24,8 @@ If you already have these installed, you'll have this starter kit running in mer
 
    If you are getting a database connection error, and to your knowledge have set up your database correctly, try commenting the following lines in /config/database.yml, and edit to suit your needs:
 
-        #host: localhost
-        #port: 5432
+        host: localhost
+        port: 5432
 
 1. Run the following command:
 
