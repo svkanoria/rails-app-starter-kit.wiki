@@ -22,7 +22,7 @@ If you already have these installed, you'll have this starter kit running in mer
 
    Also change the production database details, either now, or before you wish to push your app to production. If you use Heroku, these details will be overridden anyway, but its still good to change them, for completeness.
 
-   If you are getting a database connection error, and to your knowledge have set up your database correctly, try un-commenting the following lines in /config/database.yml, and edit to suit your needs:
+   If you are getting a database connection error, and to your knowledge have set up your database correctly, try commenting the following lines in /config/database.yml, and edit to suit your needs:
 
         #host: localhost
         #port: 5432
