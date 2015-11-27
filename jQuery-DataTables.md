@@ -10,6 +10,7 @@ We've not only provided the plugin as a standard feature, but also integrated it
 * Multi-row selection and custom bulk operations (these are not a part of vanilla jQuery Datatables)
 * The ability to render Angular directives within data table cells
 * Advanced multi-condition data filtering when combined with the [`query-builder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/query_builder/directives/query_builder_directive.js) directive - itself a highly flexible utility
+* The ability to expand rows to show additional information
 
 ## Screenshot
 
