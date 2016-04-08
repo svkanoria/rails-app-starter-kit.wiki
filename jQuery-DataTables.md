@@ -8,6 +8,7 @@ We've not only provided the plugin as a standard feature, but also integrated it
 * [`datatable`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/data_table.js) Angular directive for creating a responsive data table on screen
 * [`DataTableAdapter`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/data_table_adapter.rb) Ruby class for doing the grunt work of parsing data table requests, assembling the results and formatting them for consumption by the data table. All you need to add is 1 line of code.
 * Multi-row selection and custom bulk operations (these are not a part of vanilla jQuery Datatables)
+* Custom single row operations
 * The ability to render Angular directives within data table cells
 * Advanced multi-condition data filtering when combined with the [`query-builder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/query_builder/directives/query_builder_directive.js) directive - itself a highly flexible utility
 * The ability to expand rows to show additional information
@@ -72,7 +73,7 @@ Although these two classes handle several use cases out of the box, they can be 
 
 `DataTableAdapter` normally fetches only those columns from the database that are requested by the UI (for efficiency), but can be customized on-the-fly to fetch extra columns, or exclude some data table columns that do not map to database columns. See an example in [AttachmentsController](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/attachments_controller.rb), in the `index` action.
 
-`QueryBuilder` too tries to map UI requested columns to database columns, and supports many operators out of the box. However, it can be customized on-the-fly to handle cases where a UI column does not exist in the database, or the UI provides a custom operator. Look for this snippet, and in particular the `|filter, query|...` block:
+`QueryBuilder` too tries to map UI requested columns to database columns, and supports many operators out of the box. However, it can be customized on-the-fly to handle cases where a UI column does not exist in the database, or the UI provides a custom operator. Look for this snippet (in the users controller itself), and in particular the `|filter, query|...` block:
 
         users_filter = QueryBuilder.new(User, params[:filters]) {
             |filter, query| build_custom_logic(filter, query) }
