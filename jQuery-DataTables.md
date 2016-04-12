@@ -28,9 +28,7 @@ Lets say you want to display a data table of users. You'll need:
 
 We'll tackle the Angular code first, and then the Rails code, by showing exactly such a setup already built into this starter kit.
 
-### Angular Code
-
-#### The Angular View
+### The Angular View
 
 * Displays the data table 
 * Located at [/app/assets/javascripts/templates/admin/controllers/users/index.html](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/index.html).
@@ -41,7 +39,7 @@ It also declares a [`query-builder`](https://github.com/svkanoria/rails-app-star
 
 The values supplied to the attributes of these elements come from the controller powering this view (see next).
 
-#### The Angular Controller
+### The Angular Controller
 
 * Powers the Angular view
 * Located at [/app/assets/javascripts/admin/angular/controllers/users_ctrl.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/angular/controllers/users_ctrl.js)
@@ -60,7 +58,7 @@ For declarative single row operations in action, see the following:
 
 In particular, look for code containing `$scope.dataTableRowOps` and `row-ops=...`.
 
-#### The Rails Controller
+### The Rails Controller
 
 * Handles page/filter/sort requests from the data table
 * Located at [/app/controllers/admin/users_controller.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/admin/users_controller.rb)
@@ -84,7 +82,7 @@ The documentation in the controller code, as well as the two classes above is mo
 * How to customize `DataTableAdapter`
 * How to augment `QueryBuilder` with a custom filter when the built-in ones don't suffice
 
-#### The Rails View
+### The Rails View
 
 * Renders the Rails controller result into data table friendly JSON
 * Located at [/app/views/admin/users/index.json.jbuilder](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/views/admin/users/index.json.jbuilder)
