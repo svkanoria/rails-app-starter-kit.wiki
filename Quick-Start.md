@@ -22,7 +22,7 @@ If you already have these installed, you'll have this starter kit running in mer
 
    Also change the production database details, either now, or before you wish to push your app to production. If you use Heroku, these details will be overridden anyway, but its still good to change them, for completeness.
 
-   If you are getting a database connection error, and to your knowledge have set up your database correctly, try commenting the following lines in /config/database.yml, and edit to suit your needs:
+   If you are getting a database connection error, and to your knowledge have set up your database correctly, try commenting the following lines in /config/database.yml, or edit to suit your needs:
 
         host: localhost
         port: 5432
@@ -43,19 +43,19 @@ If you already have these installed, you'll have this starter kit running in mer
         > u.skip_confirmation!
         > u.save!
 
-   For the moment you need to create the admin user manually. However, we will be providing some seed data soon, which will include an admin user.
+   For the moment, you need to create the admin user manually. However, we will be providing some seed data soon, which will include an admin user.
 
 ## Running the App (RubyMine)
 
-This section only applies if you are using RubyMine. If you are directly using foreman, feel free to skip it.
+This section only applies if you are using RubyMine. If you are directly using [foreman](https://github.com/ddollar/foreman), feel free to skip it.
 
-Since we maintain a Procfile for declaratively running the app, we need to set up RubyMine to use this Procfile, by creating a custom run/debug configuration. The default RubyMine configuration does not pick up the Procfile.
+Since we maintain a [Procfile](https://github.com/svkanoria/rails-app-starter-kit/blob/master/Procfile) for declaratively running the app, we need to set up RubyMine to use this Procfile, by creating a custom run/debug configuration. The default RubyMine configuration does not pick up the Procfile.
 
 1. Install the 'foreman' gem:
 
         $ gem install foreman
 
-   Note that if you have Heroku toolbelt installed, it is likely that foreman was installed with it. Even if this is the case, some older versions of foreman throw an error when loading the application's YAML config files. In this case, get the latest version of foreman by doing the following:
+   Note that if you have [Heroku Toolbelt](https://toolbelt.heroku.com/) installed, it is likely that foreman was installed with it. Even if this is the case, some older versions of foreman throw an error when loading the application's YAML config files. In this case, get the latest version of foreman by doing the following:
 
         $ gem uninstall foreman
         $ gem install foreman
@@ -67,7 +67,7 @@ Since we maintain a Procfile for declaratively running the app, we need to set u
 
    As tested on RubyMine 7.1.3, this configuration works for both running and debugging. Be sure to set all environment variables on this configuration, NOT the default ones. Also set the environment variables on the 'Rails console: xxx' configuration, for the Rails console to work correctly! 
 
-   Running/Debugging via this configuration will start up both the web and worker (for background jobs) processes.
+   Running/debugging via this configuration will start up both the web and worker (for background jobs) processes.
 
 1. Run the app!
 
