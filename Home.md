@@ -6,7 +6,14 @@ This is a starter project for creating applications using the Postgres, Rails an
 
 But, whereas most such projects restrict themselves to wiring together the various pieces of the stack (including any supporting libraries) to play nicely so that you don't have to, we've gone a step or two further. 
 
-After all, the wiring is just *one* of the bits of boilerplate code that developers need to replicate for each application. There could be several others - for instance, authentication (via email and third party providers), authorization, user management, file uploading and attachment management, an admin console, secure API access via native apps and so on.
+After all, the wiring is just *one* of the bits of boilerplate code that developers need to replicate for each application. There could be several others - for instance
+* authentication (via email and third party providers) 
+* authorization, user management
+* file uploading and attachment management
+* an admin console for app admins
+* secure API access via native apps
+ 
+...and so on.
 
 Additionally, there could be bits of useful functionality such as cancelable AJAX requests, searchable and sortable AJAX based data tables, DSLs for DRYing up the code, to name a few. 
 
