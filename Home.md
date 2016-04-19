@@ -1,7 +1,7 @@
 Welcome to the Rails App Starter Kit! 
 
-* [Introduction](.#Introduction)
-* [Complete Wiring and Feature List](.#Complete-Wiring-and-Feature-List)
+* [Introduction](#introduction)
+* [Complete Wiring and Feature List](#complete-wiring-and-feature-list)
 
 # Introduction
 
