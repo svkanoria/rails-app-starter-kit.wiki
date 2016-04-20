@@ -1,8 +1,10 @@
 # Quick Start
 
-**Pre-requisites:** You must have Node, Bower and Ruby (2.2.x) installed.
+**Pre-requisites:** You must have [Node](https://nodejs.org/en), [Bower](http://bower.io) and [Ruby](https://www.ruby-lang.org/en) (2.2.2) installed.
 
 If you already have these installed, you'll have this starter kit running in mere minutes.
+
+If you wish to use a different Ruby version, remember to also change it in the [Gemfile](https://github.com/svkanoria/rails-app-starter-kit/blob/master/Gemfile) (near the top).
 
 ## Setting Up
 
@@ -69,8 +71,10 @@ Since we maintain a [Procfile](https://github.com/svkanoria/rails-app-starter-ki
 
    Running/debugging via this configuration will start up both the web and worker (for background jobs) processes.
 
-1. Run the app!
+1. **Run the app!**
 
-## What next?
+## What Next?
 
-Enable the starter kit's more advanced features such as emails, attachments, third-party authentication and more, by providing some additional configuration (coming soon; for the time being, see the [README](https://github.com/svkanoria/rails-app-starter-kit/blob/master/README.rdoc#setting-up)).
+Set up the starter kit's more advanced features such as emails, attachments, third-party authentication and more, by providing some additional configuration. 
+
+Instructions are on the [[Advanced Setup|Advanced Setup]] page.
