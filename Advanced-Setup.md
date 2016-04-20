@@ -21,6 +21,20 @@ To allow authentication via Google, create some Google OAuth2 credentials if you
 
 To disable authentication via either one of Facebook or Google, modify the `:omniauthable ...` line in [/app/models/user.rb](/app/models/user.rb) appropriately (it is self-explanatory).
 
+## Outgoing Email
+
+To set up outgoing email, set the following environment variables:
+
+    APPLICATION_HOST=<The URL serving your application>
+    SMTP_ADDRESS=<The SMTP server address>
+    SMTP_PORT=<The SMTP server port>
+    SMTP_USER_NAME=<Your SMTP user name>
+    SMTP_PASSWORD=<Your SMTP password>
+    SMTP_AUTHENTICATION=<The SMTP authentication strategy>
+    SMTP_ENABLE_STARTTLS_AUTO=<true or false>
+
+The `APPLICATION_HOST` variable is required for development and production. The others are only required in production. You need only set them in development if you want to send real emails in development.
+
 ## Attachment Library
 
 If you wish to use the attachment library for file upload management, attaching uploads to models, and viewing them, set the following environment variables. This requires some work, but is worth it!
