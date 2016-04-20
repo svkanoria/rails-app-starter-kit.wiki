@@ -20,3 +20,36 @@ To allow authentication via Google, create some Google OAuth2 credentials if you
     GOOGLE_CLIENT_DECRET=<Your Google OAuth2 client secret>
 
 To disable authentication via either one of Facebook or Google, modify the `:omniauthable ...` line in [/app/models/user.rb](/app/models/user.rb) appropriately (it is self-explanatory).
+
+## Attachment Library
+
+If you wish to use the attachment library for file upload management, attaching uploads to models, and viewing them, set the following environment variables. This requires some work, but is worth it!
+
+    AWS_ACCESS_KEY_ID=<Your AWS Access Key ID>
+    AWS_SECRET_ACCESS_KEY=<Your AWS Secret Access Key>
+    AWS_REGION=<The AWS region you are operating out of>
+    AWS_S3_BUCKET=<The S3 bucket you want to store your uploads in>
+    AWS_CF_KEY_PAIR_ID=<The CloudFront Key Pair Id>
+    AWS_CF_PRIVATE_KEY=<Contents of the Key Pair .pem file (see below)>
+    AWS_CF_DISTRIBUTION=<The CloudFront distribution linked to the bucket, starting with the protocol (http:// or https://)>
+    JW_PLAYER_ACCOUNT_TOKEN=<JWPlayer account token>
+
+And only for production, set this too:
+
+    DRAGONFLY_CDN=<The CDN used to serve Dragonfly (gem) processed images such as thumbnails etc.>
+
+The origin of the Dragonfly CDN must be set to the domain name of your app.
+
+We recommend you provision an AWS IAM user with limited permissions, so that all unrelated AWS data remains secure. These permissions must of course include uploading and deleting objects from the bucket.
+
+Also ensure that the bucket allows CORS, including the DELETE method: http://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html
+
+Our opinionated view is that S3 objects must always be accessed through the [CloudFront](https://aws.amazon.com/cloudfront) CDN, rather than directly. To set up CloudFront, see http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/PrivateContent.html
+
+Also create a CloudFront Key Pair, to be used for generating signed URLS for protected access to your S3 objects. This Key Pair will be available for download as a .pem file.
+
+Set `AWS_CF_PRIVATE_KEY` to the entire contents of the .pem file as one long string, manually inserting a `\n` at the end of each line. If setting via the command line, you should enclose the contents within double quotes.
+
+For playing back video attachments, we provide JWPlayer (an HTML5 and Flash based video player) integration out of the box. If you haven't already, you will need to sign up for an account at http://www.jwplayer.com/sign-up, so you can get an account token.
+
+If you want to use another player, you'll need to provide your own Angular directive for it (easy enough). In this case, you need not set the `JW_PLAYER_ACCOUNT_TOKEN` environment variable.
