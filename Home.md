@@ -58,7 +58,7 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * Angular "mini library" for DRYing up HTML forms, and integrating with CSRF protection and with server side form 
 validation
 * Very high level features
-  * Complete user upload management (using [FineUploader](http://fineuploader.com)), attaching uploads to models, and viewing them, via a central attachment library
+  * Complete file upload management (using [FineUploader](http://fineuploader.com)), attaching uploads to models, and viewing them, via a central attachment library
   * Full featured admin console for administrators
   * Angular code, and a Rails "mini library" for admin controlled application settings, with multi-layered fallback on Rails secrets and environment variables
   * Admin configurable outgoing email settings, built using the above application settings - [ [[Read more|Outgoing Email]] ]
