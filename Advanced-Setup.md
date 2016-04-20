@@ -2,6 +2,11 @@
 
 Once you have the starter kit up and running (see the [[Quick Start|Quick Start]] guide if you still need to do so), you can set up some of its more advanced features.
 
+* [Authentication Via Third Party Providers](#authentication-via-third-party-providers)
+* [Outgoing Email](#outgoing-email)
+* [Attachment Library](#attachment-library)
+* [Multi-threading](#multi-threading)
+
 ## Authentication Via Third Party Providers
 
 By default, the app is configured to support authentication via third party providers. If you don't need this functionality, do the following:
@@ -69,3 +74,16 @@ Set `AWS_CF_PRIVATE_KEY` to the entire contents of the .pem file as one long str
 For playing back video attachments, we provide JWPlayer (an HTML5 and Flash based video player) integration out of the box. If you haven't already, you will need to sign up for an account at http://www.jwplayer.com/sign-up, so you can get an account token.
 
 If you want to use another player, you'll need to provide your own Angular directive for it (easy enough). In this case, you need not set the `JW_PLAYER_ACCOUNT_TOKEN` environment variable.
+
+## Multi-threading
+
+The [Puma](http://puma.io) web server supports concurrent request handling, by allowing multiple worker processes per machine and multiple threads per worker.
+
+If you wish to customize worker and/or thread concurrency, set any or all of the following environment variables:
+
+    WEB_CONCURRENCY=<Number of simultaneous worker processes>
+    MAX_THREADS=<Max number of threads per worker>
+
+The defaults are 3 and 5 respectively.
+
+**IMPORTANT**: Although we believe the app to be thread-safe, there is no way to guarantee it! If you encounter any race conditions, starvation or deadlock, just set `MAX_THREADS` to 1 (for now).
