@@ -37,31 +37,31 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
 # Complete Wiring and Feature List
 
 * Stack
-  * Postgres
-  * Ruby 2.2.2, Rails 4.2.2, Angular ~1.3
-  * Puma web server
+  * [Postgres](http://www.postgresql.org)
+  * [Ruby](https://www.ruby-lang.org/en) 2.2.2, [Rails](http://rubyonrails.org) 4.2.2, [Angular](https://angularjs.org) ~1.3
+  * [Puma](http://puma.io) web server
 * Client side "low level" features
-  * Asset management using Bower
-  * Integration with the Bootstrap CSS framework
-  * Angular based routing with ui-router
-  * User confirmation before navigating away, such as from unsaved form fields (works for Angular route changes, *and* when navigating to external URLs)
+  * Asset management using [Bower](http://bower.io)
+  * Integration with the [Bootstrap](http://getbootstrap.com) CSS framework
+  * Angular based routing with [ui-router](https://angular-ui.github.io/ui-router), with helpers for authentication, role based authorization and navigation confirmation when there are unsaved form fields (works for Angular route changes, *and* when navigating to external URLs)
   * Angular based flash messages, similar to the Rails flash
-  * Decorators providing essential additional functionality for Angular resources
+  * Decorators providing useful additional functionality for Angular resources
   * A bunch of useful directives
-  * Angular and JS code testing using Teaspoon
+  * Angular and JS code testing using [Teaspoon](https://github.com/modeset/teaspoon)
 * Server side "low level" features
-  * Global key value store for keeping track of random bits of information
+  * Global key value store for keeping track of random bits of information [ [[Read more|[Strong]KeyValueStore]] ]
   * Secure API-based access for native apps
-  * Rails code testing using RSpec and other best practices
+  * Rails code testing using [RSpec](http://rspec.info) and other best practices
 * Higher level features
-  * Rails and Angular "mini libraries" for searchable and sortable AJAX based data tables using jQuery DataTables
-  * Rails and Angular code for user account management (including authentication via Facebook, Google and other providers) using Devise, and role based authorization using Pundit
+  * Rails and Angular "mini libraries" for searchable and sortable AJAX based data tables using [jQuery DataTables](https://datatables.net) [ [[Read more|jQuery DataTables]] ]
+  * Rails and Angular code for user account management (including authentication via Facebook, Google and other providers) using [Devise](https://github.com/plataformatec/devise), and role based authorization using [Pundit](https://github.com/elabs/pundit)
   * Angular "mini library" for DRYing up HTML forms, and integrating with CSRF protection and with server side form 
 validation
 * Very high level features
-  * Complete user upload management (using FineUploader), attaching uploads to models, and viewing them, via a central attachment library
+  * Complete user upload management (using [FineUploader](http://fineuploader.com)), attaching uploads to models, and viewing them, via a central attachment library
   * Full featured admin console for administrators
   * Angular code, and a Rails "mini library" for admin controlled application settings, with multi-layered fallback on Rails secrets and environment variables
+  * Admin configurable outgoing email settings, built using the above application settings - [ [[Read more|Outgoing Email]] ]
 * Other features
-  * **Multi-tenancy!!** Check out the `multi-tenant` branch for building multi-tenant applications. Provides *all* the features the master branch provides!
+  * **Multi-tenancy!!** Check out the [multi-tenant branch](https://github.com/svkanoria/rails-app-starter-kit/tree/multi-tenant) for building multi-tenant applications. Provides *all* the features the master branch provides!
   * Ready to deploy on Heroku
