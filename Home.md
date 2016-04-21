@@ -49,11 +49,11 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * A bunch of useful directives
   * Angular and JS code testing using [Teaspoon](https://github.com/modeset/teaspoon)
 * Server side "low level" features
-  * Global key value store for keeping track of random bits of information [ [[Read more|[Strong]KeyValueStore]] ]
+  * Global key value store for keeping track of random bits of information {[[Read more|[Strong]KeyValueStore]]}
   * Secure API-based access for native apps
   * Rails code testing using [RSpec](http://rspec.info) and other best practices
 * Higher level features
-  * Rails and Angular "mini libraries" for searchable and sortable AJAX based data tables using [jQuery DataTables](https://datatables.net) [ [[Read more|jQuery DataTables]] ]
+  * Rails and Angular "mini libraries" for searchable and sortable AJAX based data tables using [jQuery DataTables](https://datatables.net) {[[Read more|jQuery DataTables]]}
   * Rails and Angular code for user account management (including authentication via Facebook, Google and other providers) using [Devise](https://github.com/plataformatec/devise), and role based authorization using [Pundit](https://github.com/elabs/pundit)
   * Angular "mini library" for DRYing up HTML forms, and integrating with CSRF protection and with server side form 
 validation
@@ -61,7 +61,7 @@ validation
   * Complete file upload management (using [FineUploader](http://fineuploader.com)), attaching uploads to models, and viewing them, via a central attachment library
   * Full featured admin console for administrators
   * Angular code, and a Rails "mini library" for admin controlled application settings, with multi-layered fallback on Rails secrets and environment variables
-  * Admin configurable outgoing email settings, built using the above application settings - [ [[Read more|Outgoing Email]] ]
+  * Admin configurable outgoing email settings, built using the above application settings - {[[Read more|Outgoing Email]]}
 * Other features
   * **Multi-tenancy!!** Check out the [multi-tenant branch](https://github.com/svkanoria/rails-app-starter-kit/tree/multi-tenant) for building multi-tenant applications. Provides *all* the features the master branch provides!
   * Ready to deploy on Heroku
