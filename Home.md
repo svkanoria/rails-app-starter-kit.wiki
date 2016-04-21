@@ -51,6 +51,7 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * Asset management using [Bower](http://bower.io)
   * Global key value store for keeping track of random bits of information {[[Read more|[Strong]KeyValueStore]]}
   * Secure API-based access for native apps
+  * Background tasks using [DelayedJob](https://github.com/collectiveidea/delayed_job) (but easily swappable with any other library)
   * Miscellaneous little dev tools
   * Rails code testing using [RSpec](http://rspec.info) and other best practices
 * Higher level features
