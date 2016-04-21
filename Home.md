@@ -41,7 +41,6 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * [Ruby](https://www.ruby-lang.org/en) 2.2.2, [Rails](http://rubyonrails.org) 4.2.2, [Angular](https://angularjs.org) ~1.3
   * [Puma](http://puma.io) web server
 * Client side "low level" features
-  * Asset management using [Bower](http://bower.io)
   * Integration with the [Bootstrap](http://getbootstrap.com) CSS framework
   * Angular based routing with [ui-router](https://angular-ui.github.io/ui-router), with helpers for authentication, role based authorization and navigation confirmation when there are unsaved form fields (works for Angular route changes, *and* when navigating to external URLs)
   * Angular based flash messages, similar to the Rails flash
@@ -49,8 +48,10 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * A bunch of useful directives
   * Angular and JS code testing using [Teaspoon](https://github.com/modeset/teaspoon)
 * Server side "low level" features
+  * Asset management using [Bower](http://bower.io)
   * Global key value store for keeping track of random bits of information {[[Read more|[Strong]KeyValueStore]]}
   * Secure API-based access for native apps
+  * Miscellaneous little dev tools
   * Rails code testing using [RSpec](http://rspec.info) and other best practices
 * Higher level features
   * Rails and Angular "mini libraries" for searchable and sortable AJAX based data tables using [jQuery DataTables](https://datatables.net) {[[Read more|jQuery DataTables]]}
