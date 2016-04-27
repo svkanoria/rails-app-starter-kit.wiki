@@ -1,9 +1,12 @@
+# Home
+
 Welcome to the Rails App Starter Kit! 
 
 * [Introduction](#introduction)
 * [Complete Wiring and Feature List](#complete-wiring-and-feature-list)
+* [Quick Start](#quick-start)
 
-# Introduction
+## Introduction
 
 This is a starter project for creating applications using the Postgres, Rails and Angular stack.
 
@@ -34,7 +37,7 @@ Happily, almost every feature we've built in follows the "decorator" pattern, so
 
 If all this sounds a bit abstract, it'll become evident as you read through the rest of the wiki.
 
-# Complete Wiring and Feature List
+## Complete Wiring and Feature List
 
 * Stack
   * [Postgres](http://www.postgresql.org)
@@ -67,3 +70,7 @@ validation
 * Other features
   * **Multi-tenancy!!** Check out the [multi-tenant branch](https://github.com/svkanoria/rails-app-starter-kit/tree/multi-tenant) for building multi-tenant applications. Provides *all* the features the master branch provides!
   * Ready to deploy on Heroku
+
+## Quick Start
+
+Head over to the [[Quick Start|Quick-Start]] page, and get started in minutes.
