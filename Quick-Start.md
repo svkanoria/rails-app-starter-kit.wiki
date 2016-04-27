@@ -1,5 +1,7 @@
 # Quick Start
 
+_NOTE: This page pertains only to the standard or 'single tenant' version of the starter kit. Instructions for the multi-tenant version are coming soon._
+
 **Pre-requisites:** You must have [Node](https://nodejs.org/en), [Bower](http://bower.io) and [Ruby](https://www.ruby-lang.org/en) (2.2.2) installed.
 
 If you already have these installed, you'll have this starter kit running in minutes.
