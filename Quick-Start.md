@@ -77,4 +77,4 @@ Since we maintain a [Procfile](https://github.com/svkanoria/rails-app-starter-ki
 
 Set up the starter kit's more advanced features such as third party authentication, outgoing email, attachments and more, via instructions on the [[Advanced Setup|Advanced Setup]] page.
 
-Or, understand the application structure on the [[Application Structure|Application Structure]] page.
+Or, understand the application directory and file structure on the [[Application Structure|Application Structure]] page.
