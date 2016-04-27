@@ -73,4 +73,4 @@ validation
 
 ## Quick Start
 
-Head over to the [[Quick Start|Quick-Start]] page, and get started in minutes.
+Head over to the [[Quick Start|Quick Start]] page, and get started in minutes.
