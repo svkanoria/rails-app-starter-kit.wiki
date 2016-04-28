@@ -1,3 +1,5 @@
+We provide/integrate some useful dev tools to make your life easier as a developer:
+
 * [Rails Generators](#rails-generators)
 * [Model Annotation](#model-annotation)
 * [Concise Logging](#concise-logging)
@@ -8,7 +10,7 @@ Rails generators have been configured not to generate non-useful files such as a
 
 ## Model Annotation
 
-We use the 'annotate' gem to add column information to models. Without this, it is difficult to know at a glance the columns within a model table. Run this gem generally after you run a migration, as follows:
+We use the [annotate](https://github.com/ctran/annotate_models) gem to add column information to models. Without this, it is difficult to know at a glance the columns within a model table. Run this gem generally after you run a migration, as follows:
 
     $ annotate --position before
 
