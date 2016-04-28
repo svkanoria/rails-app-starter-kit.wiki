@@ -1,5 +1,3 @@
-# [Strong]KeyValueStore
-
 It is not uncommon to want to persist little bits of random information such as counters, flags etc. For example, you may like to keep a running count of certain occurrences or events in your application. Or you may need to "bookmark" a long running job from time to time, to be able to resume from the last saved bookmark in case of failure.
 
 We provide this functionality in the form of a global key value store, via:
