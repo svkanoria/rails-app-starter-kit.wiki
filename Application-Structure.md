@@ -1,5 +1,3 @@
-# Application Structure
-
 The starter kit's application structure is similar to a standard Rails app, with certain additions, a mostly comprehensive sampling of which is shown below:
 
     app
