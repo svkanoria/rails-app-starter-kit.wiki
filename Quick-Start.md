@@ -1,5 +1,3 @@
-# Quick Start
-
 _NOTE: This page pertains only to the standard or 'single tenant' version of the starter kit. Instructions for the multi-tenant version are coming soon._
 
 **Pre-requisites:** You must have [Node](https://nodejs.org/en), [Bower](http://bower.io) and [Ruby](https://www.ruby-lang.org/en) (2.2.2) installed.
@@ -19,8 +17,7 @@ If you wish to use a different Ruby version, remember to also change it in the [
    a pain. See http://stackoverflow.com/questions/19262312/installing-pg-gem-failure-to-build-native-extension
    for help.
 
-1. Create two databases named as follows, or edit [/config/database.yml](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/database.yml) to suit
-   your needs, and then create the appropriate databases:
+1. Create two databases named as follows, or edit [/config/database.yml](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/database.yml) to suit your needs, and then create the appropriate databases:
    * rails-app-starter-kit_development (for developing)
    * rails-app-starter-kit_test (for testing)
 
@@ -37,8 +34,7 @@ If you wish to use a different Ruby version, remember to also change it in the [
 
    This will set up the required tables in the database. If a rake version mismatch throws up an error, run the command (and all future rake commands) in the bundler's context as follows: `bundle exec rake db:migrate`.
 
-1. Change the session key in [/config/initializers/session_store.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/initializers/session_store.rb) to suit your
-   application.
+1. Change the session key in [/config/initializers/session_store.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/initializers/session_store.rb) to suit your application.
 
 1. Run the Rails console, and create an admin user as follows:
 
@@ -51,7 +47,7 @@ If you wish to use a different Ruby version, remember to also change it in the [
 
 ## Running the App (RubyMine)
 
-This section only applies if you are using RubyMine. If you are directly using [foreman](https://github.com/ddollar/foreman), feel free to skip it.
+This section only applies if you are using RubyMine. If you are directly using [foreman] (https://github.com/ddollar/foreman), feel free to skip it.
 
 Since we maintain a [Procfile](https://github.com/svkanoria/rails-app-starter-kit/blob/master/Procfile) for declaratively running the app, we need to set up RubyMine to use this Procfile, by creating a custom run/debug configuration. The default RubyMine configuration does not pick up the Procfile.
 
