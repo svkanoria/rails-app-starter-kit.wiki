@@ -4,4 +4,6 @@ To add/remove front-end libraries, add-to/remove-from the [/bower.json](https://
 
     $ rake bower:install
 
-Also remember to reference/de-reference the relevant files in '/app/assets/javascripts/([client](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/client/application.js)|[admin](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/application.js))/application.js', and/or '/app/assets/stylesheets/([client](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/stylesheets/client/application.scss)|[admin](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/stylesheets/admin/application.scss))/application.css'.
+Also remember to reference/de-reference the relevant files in:
+* /app/assets/javascripts/([client](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/client/application.js)|[admin](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/application.js))/application.js
+* /app/assets/stylesheets/([client](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/stylesheets/client/application.scss)|[admin](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/stylesheets/admin/application.scss))/application.css
