@@ -73,4 +73,4 @@ validation
 
 ## Quick Start
 
-Want to get started with building your own application on the starter kit? If so, head over to the [[Quick Start|Quick Start]] page, and get set up and running in minutes.
+Interested in using the starter kit to build your own application? Then head over to the [[Quick Start|Quick Start]] page, and get set up and running in minutes.
