@@ -1,6 +1,6 @@
-## Introduction
-
 Welcome to the Rails App Starter Kit! 
+
+## Introduction
 
 This is a starter project for creating applications using the Postgres, Rails and Angular stack.
 
