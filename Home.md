@@ -8,7 +8,7 @@ Or rather, **its a starter project on steroids.**
 
 Whereas most such projects restrict themselves to wiring together the various pieces of the stack (including any supporting libraries) to play nicely so that you don't have to, we've gone a step or two further.
 
-### Feature Packed ... 
+###### Feature Packed ... 
 
 After all, the wiring is just *one* of the bits of boilerplate code that developers need to replicate for each application. There could be several others - for instance
 * authentication (via email and third party providers) 
@@ -23,7 +23,7 @@ Additionally, there could be bits of useful functionality such as cancelable AJA
 
 We've built in *all* of the above and much more into the starter kit! Our mission is to give you *as much boiler plate code as possible*, so that you can focus on just your business logic.
 
-### ... Yet Completely Customizable
+###### ... Yet Completely Customizable
 
 Of course, its all very well for us to provide so much out of the box. But what if you don't want to use a particular feature we provide? Or if you want to implement your own solution for it? 
 
