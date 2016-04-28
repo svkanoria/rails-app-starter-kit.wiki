@@ -65,6 +65,6 @@ validation
   * **Multi-tenancy!!** Check out the [multi-tenant branch](https://github.com/svkanoria/rails-app-starter-kit/tree/multi-tenant) for building multi-tenant applications. Provides *all* the features the master branch provides!
   * Ready to deploy on Heroku
 
-## What Next
+## What Next?
 
 Interested in using the starter kit to build your own application? Then head over to the [[Quick Start|Quick Start]] page, and get set up and running in minutes.
