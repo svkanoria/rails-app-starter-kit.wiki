@@ -1,4 +1,4 @@
-We provide/integrate some useful dev tools to make your life easier as a developer:
+We provide/integrate some useful dev tools - little things to make life easier for a developer:
 
 * [Rails Generators](#rails-generators)
 * [Model Annotation](#model-annotation)
