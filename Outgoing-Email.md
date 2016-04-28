@@ -1,5 +1,3 @@
-# Outgoing Email
-
 Rails already provides outgoing email functionality via [ActionMailer](http://guides.rubyonrails.org/action_mailer_basics.html). All we do is add a bit of configurability on top, by enabling app admins to set SMTP settings and some other sender information through the admin UI.
 
 But this is something that could easily be configured through environment variables or Rails secrets, so why this sugar? Because 1) admins might actually benefit from being able to set/change these settings, and 2) for multi-tenanted apps, this would actually become essential as each tenant would ideally like to use their own SMTP server.
