@@ -68,7 +68,9 @@ Since we maintain a [Procfile](https://github.com/svkanoria/rails-app-starter-ki
 
    As tested on RubyMine 2016.1 on Kubuntu 16.04, this configuration works for both running and debugging. Be sure to set all environment variables either in a '.env' file (which if present, is read by foreman), or directly on this configuration. 
 
-Normally, you would not need to set environment variables to run and work with Rails console, but if you do, then set all required variables on the 'Rails console: xxx' configuration. 
+   Normally, you would not need to set environment variables to run and work with Rails console, but if you do, then set all required variables on the 'Rails console: xxx' configuration.
+
+   _NOTE: Merely to run the application, you don't really need to set any environment variables, but to use many of its advanced features, you do. See possibilites on the [[Advanced Setup|Advanced Setup]] page._
 
    Running/debugging via this configuration will start up both the web and worker (for background jobs) processes.
 
