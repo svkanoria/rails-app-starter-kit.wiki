@@ -1,6 +1,6 @@
 _NOTE: This page pertains only to the standard or 'single tenant' version of the starter kit. Instructions for the multi-tenant version are coming soon._
 
-**Pre-requisites:** You must have [Node](https://nodejs.org/en), [Bower](http://bower.io) and [Ruby](https://www.ruby-lang.org/en) (2.2.2) installed.
+**Pre-requisites:** You must have [Node](https://nodejs.org/en), [Bower](http://bower.io) and [Ruby](https://www.ruby-lang.org/en) (2.2.4) installed.
 
 If you already have these installed, you'll have this starter kit running in minutes.
 
@@ -23,9 +23,10 @@ If you wish to use a different Ruby version, remember to also change it in the [
 
    Also change the production database details, either now, or before you wish to push your app to production. If you use Heroku, these details will be overridden anyway, but its still good to change them, for completeness.
 
-   If you are getting a database connection error, and to your knowledge have set up your database correctly, try commenting the following lines in /config/database.yml, or edit to suit your needs:
+   If you are getting a database connection error, and to your knowledge have set up your database correctly, try uncommenting the following lines in /config/database.yml, and edit to suit your needs:
 
         host: localhost
+        
         port: 5432
 
 1. Run the following command:
