@@ -55,7 +55,7 @@ Since we maintain a [Procfile](https://github.com/svkanoria/rails-app-starter-ki
 
         $ gem install foreman
 
-   Note that if you have [Heroku Toolbelt](https://toolbelt.heroku.com/) installed, it is likely that foreman was installed with it. Even if this is the case, some older versions of foreman throw an error when loading the application's YAML config files. In this case, get the latest version of foreman by doing the following:
+   Note that if you have had [Heroku Toolbelt](https://toolbelt.heroku.com/) installed for long enough, it is likely that foreman was installed with it (newer versions have replaced it with [Heroku Local](https://devcenter.heroku.com/articles/heroku-local)). Even if this is the case, some older versions of foreman throw an error when loading the application's YAML config files. In this case, get the latest version of foreman by doing the following:
 
         $ gem uninstall foreman
         $ gem install foreman
@@ -65,7 +65,9 @@ Since we maintain a [Procfile](https://github.com/svkanoria/rails-app-starter-ki
    1. Click on the '+' button, then select 'Gem Command'
    1. Enter the following: Name: Foreman, Gem name = foreman, Executable name = foreman, Arguments = start
 
-   As tested on RubyMine 7.1.3, this configuration works for both running and debugging. Be sure to set all environment variables on this configuration, NOT the default ones. Also set the environment variables on the 'Rails console: xxx' configuration, for the Rails console to work correctly! 
+   As tested on RubyMine 2016.1 on Kubuntu 16.04, this configuration works for both running and debugging. Be sure to set all environment variables either in a '.env' file (which if present, is read by foreman), or directly on this configuration. 
+
+Normally, you would not need to set environment variables to run and work with Rails console, but if you do, then set all required variables on the 'Rails console: xxx' configuration. 
 
    Running/debugging via this configuration will start up both the web and worker (for background jobs) processes.
 
