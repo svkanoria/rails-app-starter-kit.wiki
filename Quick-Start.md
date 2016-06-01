@@ -2,9 +2,9 @@ _NOTE: This page pertains only to the standard or 'single tenant' version of the
 
 **Pre-requisites:** You must have [Node](https://nodejs.org/en), [Bower](http://bower.io) and [Ruby](https://www.ruby-lang.org/en) (2.2.4) installed.
 
-Note that Node must be installed system-wide, and not merely with NVM. Its okay if you are using NVM to manage your Node installation(s), you can just install it system-wide too.
-
 If you already have these installed, you'll have this starter kit running in minutes.
+
+Note that Node must be installed system-wide, and not merely with [NVM](https://github.com/creationix/nvm). Its okay if you are using NVM, just install Node system-wide too.
 
 If you wish to use a different Ruby version, remember to also change it in the [Gemfile](https://github.com/svkanoria/rails-app-starter-kit/blob/master/Gemfile) (near the top).
 
