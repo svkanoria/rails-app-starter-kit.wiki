@@ -4,9 +4,9 @@ _NOTE: This page pertains only to the standard or 'single tenant' version of the
 
 If you already have these installed, you'll have this starter kit running in minutes.
 
-Note that Node must be installed system-wide, and not merely with [NVM](https://github.com/creationix/nvm). Its okay if you are using NVM, just install Node system-wide too.
+_NOTE: Node must be installed system-wide, and not merely with [NVM](https://github.com/creationix/nvm). Its okay if you are using NVM, just install Node system-wide too._
 
-If you wish to use a different Ruby version, remember to also change it in the [Gemfile](https://github.com/svkanoria/rails-app-starter-kit/blob/master/Gemfile) (near the top).
+If you wish to use a different Ruby version, remember to also change it in the [Gemfile](https://github.com/svkanoria/rails-app-starter-kit/blob/master/Gemfile) (near the top). At present, Ruby 2.3 is not supported. We are working on it.
 
 ## Setting Up
 
@@ -68,7 +68,7 @@ Since we maintain a [Procfile](https://github.com/svkanoria/rails-app-starter-ki
    1. Click on the '+' button, then select 'Gem Command'
    1. Enter the following: Name: Foreman, Gem name = foreman, Executable name = foreman, Arguments = start
 
-   As tested on RubyMine 2016.1 on Kubuntu 16.04, this configuration works for both running and debugging. Be sure to set all environment variables either in a '.env' file (which if present, is read by foreman), or directly on this configuration. 
+   As tested on RubyMine 2016.1 on Ubuntu 16.04, this configuration works for both running and debugging. Be sure to set all environment variables either in a '.env' file (which if present, is read by foreman), or directly on this configuration. 
 
    Normally, you would not need to set environment variables to run and work with Rails console, but if you do, then set all required variables on the 'Rails console: xxx' configuration.
 
