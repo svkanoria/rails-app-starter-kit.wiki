@@ -19,7 +19,7 @@ After all, the wiring is just *one* of the bits of boilerplate code that develop
  
 ...and so on.
 
-Additionally, there could be bits of useful functionality such as cancelable AJAX requests, searchable and sortable AJAX based data tables, DSLs for DRYing up the code, to name a few. 
+Additionally, there could be bits of useful functionality such as searchable and sortable AJAX based data tables, DSLs for DRYing up the code, to name a few. 
 
 We've built in *all* of the above and much more into the starter kit! Our mission is to give you *as much boiler plate code as possible*, so that you can focus on just your business logic.
 
@@ -27,7 +27,7 @@ We've built in *all* of the above and much more into the starter kit! Our missio
 
 Of course, its all very well for us to provide so much out of the box. But what if you don't want to use a particular feature we provide? Or if you want to implement your own solution for it? 
 
-Happily, almost every feature we've built in follows the "decorator" pattern, so you can take it or leave it, as you wish. Even within a feature itself, if it involves several moving parts, we've tried to separate the parts' interfaces and implementations, so that you can replace each part separately. 
+Happily, almost every feature we've built in follows a "decorator" pattern of sorts, so you can take it or leave it, as you wish. Even within a feature itself, if it involves several moving parts, we've tried to separate the parts' interfaces and implementations, so that you can replace each part separately. 
 
 If all this sounds a bit abstract, it'll become evident as you read through the rest of the wiki.
 
@@ -35,7 +35,7 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
 
 * Stack
   * [Postgres](http://www.postgresql.org)
-  * [Ruby](https://www.ruby-lang.org/en) 2.2.2, [Rails](http://rubyonrails.org) 4.2.2, [Angular](https://angularjs.org) ~1.3
+  * [Ruby](https://www.ruby-lang.org/en) 2.4, [Rails](http://rubyonrails.org) 4.2, [Angular](https://angularjs.org) 1.5
   * [Puma](http://puma.io) web server
 * Client side "low level" features
   * Integration with the [Bootstrap](http://getbootstrap.com) CSS framework
