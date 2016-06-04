@@ -1,0 +1,25 @@
+The requirement to manage user accounts (including authentication and authorization) is a given for most applications. We provide authentication, authorization and an admin page for adding/editing/deleting users. 
+
+## Authentication
+
+Authentication is implemented using [Devise](https://github.com/plataformatec/devise), the most popular Ruby gem for this purpose.
+
+Although we are developing a single page application, the entire Devise workflow is, after weighing the pros and cons, deliberately kept outside of Angular. That is, the authentication views are fully server-rendered ones. See [here](https://medium.com/opinionated-angularjs/techniques-for-authentication-in-angularjs-applications-7bbf0346acec) for a detailed discussion; note however that our implementation is different.
+
+Relevant files in our implementation are:
+* [/app/controllers/application_controller](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/application_controller.rb) (the 'set_sign_in_redirect' method)
+* [/app/assets/javascripts/shared/angular/directives/authentication_links.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/authentication_links.js)
+* All devise related files, of course
+
+However, certain points of integration between the server and Angular code are required, such as accessing the current user from within Angular, and redirecting to the sign-in page for access controlled Angular routes.
+
+In the Angular code, the currently signed in user details are available via the [AuthSvc](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/services/auth_svc.js) service. We have also provided helper methods to control access to certain routes, in the [ROUTE_UTILS](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/route_utils/constants/route_utils_const.js) constant. See the following for more details:
+* [/app/assets/javascripts/shared/angular/services/auth_svc.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/services/auth_svc.js)
+* [/app/assets/javascripts/shared/angular/modules/route_utils/constants/route_utils_const.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/route_utils/constants/route_utils_const.js)
+* [/app/assets/javascripts/client/angular/routes.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/client/angular/routes.js) (search for 'R.' and 'ROUTE_UTILS')
+
+### Authentication via Facebook and Google
+
+We also provide authentication with Facebook and Google out of the box, as well as easy integration with other providers such as Twitter and more.
+
+See the [[Advanced Setup|Advanced Setup#authentication-via-third-party-providers]] page for how to enable Facebook/Google authentication.
