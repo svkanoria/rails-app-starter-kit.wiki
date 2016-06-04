@@ -11,7 +11,7 @@ Relevant files in our implementation are:
 * [/app/assets/javascripts/shared/angular/directives/authentication_links.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/authentication_links.js)
 * All devise related files, of course
 
-However, certain points of integration between the server and Angular code are required, such as accessing the current user from within Angular, and redirecting to the sign-in page for access controlled Angular routes.
+However, certain points of integration between the Rails and Angular code are required, such as accessing the current user from within Angular, and redirecting to the sign-in page for access controlled Angular routes.
 
 In the Angular code, the currently signed in user details are available via the [AuthSvc](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/services/auth_svc.js) service. We have also provided helper methods to control access to certain routes, in the [ROUTE_UTILS](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/route_utils/constants/route_utils_const.js) constant. See the following for more details:
 * [/app/assets/javascripts/shared/angular/services/auth_svc.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/services/auth_svc.js)
@@ -30,3 +30,18 @@ See the [Devise wiki] for how to integrate other providers. This is to be done a
 * [/config/routes.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/routes.rb)
 * [/app/controllers/omniauth_callbacks_controller.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/omniauth_callbacks_controller.rb)
 * [/app/models/user.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/user.rb)
+
+## Authorization
+
+We provide role-based authorization.
+
+In the Rails code, this is done via two gems:
+* [rolify](https://github.com/RolifyCommunity/rolify): For assigning roles to
+  users
+* [pundit](https://github.com/elabs/pundit): For authorizing actions based on
+  roles
+
+In the Angular code, a little library is provided that lets you define which roles can access which routes. For simple logic, this should suffice. For more complex logic, this library provides a way to check authorization from the server before allowing a route to be accessed. The relevant files are:
+* [/app/assets/javascripts/shared/angular/services/auth_svc.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/services/auth_svc.js)
+* [/app/assets/javascripts/shared/angular/modules/route_utils/constants/route_utils_const.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/route_utils/constants/route_utils_const.js)
+* [/app/assets/javascripts/client/angular/routes.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/client/angular/routes.js) (search for 'R.' and 'ROUTE_UTILS')
