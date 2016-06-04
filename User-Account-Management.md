@@ -23,3 +23,10 @@ In the Angular code, the currently signed in user details are available via the 
 We also provide authentication with Facebook and Google out of the box, as well as easy integration with other providers such as Twitter and more.
 
 See the [[Advanced Setup|Advanced Setup#authentication-via-third-party-providers]] page for how to enable Facebook/Google authentication.
+
+### Authentication via Other Providers
+
+See the [Devise wiki] for how to integrate other providers. This is to be done along the same lines as integrating Facebook and Google, and since we provide these two integrations out of the box, much of the code required therein is already present. The relevant files are:
+* [/config/routes.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/routes.rb)
+* [/app/controllers/omniauth_callbacks_controller.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/omniauth_callbacks_controller.rb)
+* [/app/models/user.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/user.rb)
