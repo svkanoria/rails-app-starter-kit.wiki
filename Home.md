@@ -53,7 +53,7 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * Rails code testing using [RSpec](http://rspec.info) and other best practices
 * Higher level features
   * Rails and Angular "mini libraries" for searchable and sortable AJAX based data tables using [jQuery DataTables](https://datatables.net) {[[Read more|jQuery DataTables]]}
-  * Rails and Angular code for user account management (including authentication via Facebook, Google and other providers) using [Devise](https://github.com/plataformatec/devise), and role based authorization using [Pundit](https://github.com/elabs/pundit)
+  * Rails and Angular code for user account management (including authentication via Facebook, Google and other providers) using [Devise](https://github.com/plataformatec/devise), and role based authorization using [Pundit](https://github.com/elabs/pundit) {[[Read more|User Account Management]]}
   * Angular "mini library" for DRYing up HTML forms, and integrating with CSRF protection and with server side form 
 validation
 * Very high level features
