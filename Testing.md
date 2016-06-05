@@ -24,7 +24,7 @@ Many controller tests require a user (possibly having certain roles) to be signe
 * [/spec/support/controller_macros.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/spec/support/controller_macros.rb)
 * [/spec/factories/users.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/spec/factories/users.rb)
 
-==== Authorization Policy Testing
+### Authorization Policy Testing
 
 We provide an easy way to test authorization policies generated using Pundit. See [/spec/support/pundit_matcher.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/spec/support/pundit_matcher.rb) for relevant RSpec matchers.
 
