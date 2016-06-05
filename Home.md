@@ -14,7 +14,7 @@ To access the admin console, sign in with the following credentials:
 * Email: admin@rails-app-starter-kit.com
 * Password: admin123
 
-For accessing via native apps, the app access token is z23498f58959thf85. See the [[Access from Native Apps|Access Fron Native Apps]] page for details. To simulate sending requests from a native app, you can use something like [Postman](https://www.getpostman.com) on your PC or browser.
+For accessing via native apps, the app access token is z23498f58959thf85. See the [[Access From Native Apps|Access From Native Apps]] page for details. To simulate sending requests from a native app, you can use something like [Postman](https://www.getpostman.com) on your PC or browser.
 
 ## Introduction
 
