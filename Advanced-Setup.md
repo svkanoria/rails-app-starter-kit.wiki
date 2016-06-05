@@ -1,9 +1,18 @@
 Once you have the starter kit up and running (see the [[Quick Start|Quick Start]] guide if you still need to do so), you can set up some of its more advanced features.
 
+* [Access From Native Apps](#access-from-native-apps)
 * [Authentication Via Third Party Providers](#authentication-via-third-party-providers)
 * [Outgoing Email](#outgoing-email)
 * [Attachment Library](#attachment-library)
 * [Multi-threading](#multi-threading)
+
+## Access From Native Apps
+
+If you wish to allow API-based access for native apps, set the following environment variable:
+
+    APP_ACCESS_TOKEN=<Some random string>
+
+From your native app, you must then send this token with each request, thru the 'X-App-Access-Token' header.
 
 ## Authentication Via Third Party Providers
 
