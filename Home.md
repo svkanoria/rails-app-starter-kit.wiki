@@ -1,5 +1,21 @@
 Welcome to the Rails App Starter Kit! 
 
+## Demo
+
+http://rails-app-starter-kit.herokuapp.com
+
+Please treat any data (posts, users etc.) as transient, since these may be cleaned up from time to time.
+
+The app's admin console can be accessed at:
+
+http://rails-app-starter-kit.herokuapp.com/admin/
+
+To access the admin console, sign in with the following credentials:
+* Email: admin@rails-app-starter-kit.com
+* Password: admin123
+
+For accessing via native apps, the app access token is z23498f58959thf85. See the [[Access from Native Apps|Access Fron Native Apps]] page for details. To simulate sending requests from a native app, you can use something like [Postman](https://www.getpostman.com) on your PC or browser.
+
 ## Introduction
 
 This is a starter project for creating applications using the Postgres, Rails and Angular stack.
