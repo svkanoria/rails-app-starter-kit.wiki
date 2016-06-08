@@ -31,6 +31,8 @@ We would like a post to accept a single image (uploadable *only* by the creator 
 
 We provide a convenient DSL for declaratively specifying just these types of scenarios and constraints, which is flexible enough to handle pretty much any scenario/constraint you can come up with. The DSL is defined in [`ActsAsAttachmentOwner`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/concerns/acts_as_attachment_owner.rb), and the code is well documented.
 
+`ActsAsAttachmentOwner` is written as an `ActiveSupport::Concern`, and any model that needs to be able to accept attachments must `include` this concern. 
+
 The [`Post`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/post.rb) model uses this DSL to specify the attachments it accepts, and with what constraints. Read together with the DSL documentation, is self-explanatory.
 
 ### Setting Up the Angular View To Accept Attachments
@@ -42,5 +44,5 @@ This is done simply by sprinkling some [`attachment-drop`](https://github.com/sv
 `attachment-drop` needs to display the list of files currently attached, which means it needs this information to come from the server. Since the controller powering the Angular 'edit post' view gets the details of the post to be edited from the 'edit' action of the Rails `PostsController`, the corresponding Rails [view](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/views/posts/edit.json.jbuilder) that renders the post's JSON to the client is where this needs to happen. The details of the currently attached files need to be in a particular format, and we provide an easy way of ensuring this:
 
 In this view, there are two fragments of code that are of note:
-* The ['layouts/attachments_by_role']() partial renders the attachments related JSON correctly
-* The [`all_attachment_joins_by_role`]() method (defined in [`ActsAsAttachmentOwner`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/concerns/acts_as_attachment_owner.rb)) generates the JSON to be rendered by the above partial
+* The ['layouts/attachments_by_role'](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/views/layouts/_attachments_by_role.json.jbuilder) partial renders the attachments related JSON correctly
+* The `all_attachment_joins_by_role` method (defined in [`ActsAsAttachmentOwner`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/concerns/acts_as_attachment_owner.rb)) generates the JSON to be rendered by the above partial
