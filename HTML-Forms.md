@@ -4,11 +4,22 @@ Rails provides great support for forms with its [form helpers](http://guides.rub
 
 Unfortunately, we lose all this goodness when we switch to using Angular. Or do we? Well... yes we do, but with some of the functionality that we provide, we get some of it back:
 
+### DRYing Up Forms
+
+We provide a set of simple directives to DRY up HTML forms, somewhat in the style of Simple Form or Formtastic. These directives can be found in the [FormBuilder](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/assets/javascripts/shared/angular/modules/form_builder) Angular module. 
+
+Their documentation sheds some light on how to work, and how to work together, but the easier way to learn how to use them is through some examples. In order of usage complexity, see the Angular views for:
+* [Editing a post](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/client/controllers/posts/_form.html)
+* [Editing a user](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/edit.html)
+* [Creating a new user](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/new.html)
+
 ### CSRF Protection
 
 Using 'raw' HTML forms in Angular (since we have no access to Rails' form helpers) does not play well with CSRF protection. Fortunately, the [ng-rails-csrf](https://github.com/xrd/ng-rails-csrf) gem comes to our rescue, by automatically adding the CSRF token to HTTP headers. All we do is include this gem.
 
-### Integration With Server-Side Form Validation
+### Integration With Server Side Form Validation
 
-A benefit of using something like Angular is that you can have snappy client-side form validation whenever possible, and save the time and effort needed for a server round-trip. However, client-side validation may not cover all cases, and even if it does, leads to code duplication.
+A benefit of using something like Angular is that you can have snappy client side form validation whenever possible, and save the time and effort needed for a server round-trip. However, client side validation may not cover all cases, and even if it does, leads to code duplication.
+
+We provide a very simple way for Angular forms to integrate with server side validation, such as adding the `ng-invalid` classes, and displaying the errors returned from the server, for the affected form fields.
 
