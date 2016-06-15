@@ -27,8 +27,18 @@ A benefit of using something like Angular is that you can have snappy client sid
 
 We provide a very simple way for Angular forms to integrate with server side validation, such as adding the `ng-invalid` classes, and displaying the errors returned from the server, for the affected form fields.
 
+_Note: We could have used Angular's built-in `ng-messages` functionality, and eventually we will get around to it. However, for now we have our own 'homegrown' implementation which is what it is._
+
+This integration requires no change on the server side. It works via the [`fb-errors`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/form_builder/directives/fb_errors.js) directive, which can be used standalone, or together with the [`fb-field`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/form_builder/directives/fb_field.js) directive. Both these directives are part of the FormBuilder Angular module.
+
+Their docs provide sufficient usage instructions. 
+
+You can also see some actual usage by studying the views and controllers enumerated above.
+
 ### Confirming Navigation Away From a "Dirty" Form
 
-A form is "dirty" if there are as yet unsaved fields. In such cases, it is good to warn the user if they try to navigate away to another page. This is easily done using the [`confirm-dirty-form`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/route_utils/directives/confirm_dirty_form.js) directive. Note that this directive actually lives in the [RouteUtils](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/assets/javascripts/shared/angular/modules/route_utils) Angular module, not within FormBuilder.
+A form is "dirty" if there are as yet unsaved fields. In such cases, it is good to warn the user if they try to navigate away to another page. This is easily done using the [`confirm-dirty-form`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/route_utils/directives/confirm_dirty_form.js) directive. Note that this directive actually lives in the [RouteUtils](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/assets/javascripts/shared/angular/modules/route_utils) Angular module, not in FormBuilder.
 
-Its documentation provide sufficient usage instructions. In fact, you can see some actual usage by studying the views and controllers enumerated above.
+Its documentation provides sufficient usage instructions. 
+
+You can also see some actual usage by studying the views and controllers enumerated above.
