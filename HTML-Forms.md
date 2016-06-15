@@ -27,3 +27,8 @@ A benefit of using something like Angular is that you can have snappy client sid
 
 We provide a very simple way for Angular forms to integrate with server side validation, such as adding the `ng-invalid` classes, and displaying the errors returned from the server, for the affected form fields.
 
+### Confirming Navigation Away From a "Dirty" Form
+
+A form is "dirty" if there are as yet unsaved fields. In such cases, it is good to warn the user if they try to navigate away to another page. This is easily done using the [`confirm-dirty-form`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/route_utils/directives/confirm_dirty_form.js) directive. Note that this directive actually lives in the [RouteUtils](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/assets/javascripts/shared/angular/modules/route_utils) Angular module, not within FormBuilder.
+
+Its documentation provide sufficient usage instructions. In fact, you can see some actual usage by studying the views and controllers enumerated above.
