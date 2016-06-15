@@ -15,6 +15,7 @@ We provide a full featured, flexible solution right out of the box!
 * [`attachment-drop`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/attachment_library/directives/attachment_drop.js) Directive to attach file(s) to a model, by dragging and dropping from the attachment library; or to detach file(s) from a model
 * [`attachment-viewer`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/attachment_library/directives/attachment_viewer.js) Directive for viewing individual attachments. Depending on the type of attachment (video, image, document) an appropriate player or viewer is used.
 * The user can continue to use and navigate through the application while files are uploading
+* AWS [S3](https://aws.amazon.com/s3) storage support out of the box, with chunked and resumable uploading, and protected access via AWS's [CloudFront](https://aws.amazon.com/cloudfront) CDN (can be easily extended to support different/additional backing stores and CDNs)
 
 _Note: We use [FineUploader](http://fineuploader.com) to carry out the actual uploads. If you're not developing an open-source application, a license must be purchased. The same goes for [JWPlayer](https://www.jwplayer.com), an HTML5 and Flash based video player we use for playing back video attachments. Neither is very costly. However, if you wish, you can easily replace these with your own._
 
@@ -47,3 +48,30 @@ This is done simply by sprinkling some [`attachment-drop`](https://github.com/sv
 In this view, there are two fragments of code that are of note:
 * The ['layouts/attachments_by_role'](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/views/layouts/_attachments_by_role.json.jbuilder) partial renders the attachments related JSON correctly
 * The `all_attachment_joins_by_role` method (defined in [`ActsAsAttachmentOwner`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/concerns/acts_as_attachment_owner.rb)) generates the JSON to be rendered by the above partial
+
+## Extending the Functionality
+
+We provide plenty out of the box to get you started, but of course, your app will likely outgrow the provided functionality, or will need to work with your choice of 3rd party services and libraries. For example:
+* You may decide to use a different/additional backing store (Azure or Google) or CDN (CloudFlare or Akamai) instead-of/together-with AWS S3 and CloudFront (that are supported out of the box)
+* You may decide to use your own uploader instead of our choice of FineUploader
+* You may require additional file types to be viewed directly from the browser, using a specialized JavaScript library for this purpose
+
+All of this is easily possible.
+
+### Switching/Adding Backing Stores and/or CDNs
+
+Instructions for doing so are documented in the Rails [Attachment](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/attachment.rb) model.
+
+Of course, you may also need to write sone code to interface with your chosen backing store and/or CDN (for example, for deleting a file on the backing store, for getting an access URL from the CDN etc.).
+
+### Using Your Own Uploader
+
+We provide FineUploader via the [`fine-uploader`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/attachment_library/directives/fine_uploader.js) directive. This directive is used in the [template](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/shared/directives/attachment_library.html) of the [`attachment-library`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/attachment_library/directives/attachment_library_directive.js) directive, which is responsible for managing uploaded files on screen, and assembles together various parts (the attachment browser, the uploader etc.) for display.
+
+To use your own uploader, you first need to create a directive for it. Then, you need to substitute `fine-uploader` with your own directive in the template mentioned above. See the [`attachment-library`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/attachment_library/directives/attachment_library_directive.js) documentation for more detailed instructions.
+
+### Adding Browser Viewers for Additional File Types
+
+The [`attachment-viewer`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/attachment_library/directives/attachment_viewer.js) directive is responsible for viewing attachments in the browser. By itself, it does nothing. Rather, it relies on the [AttachmentViewerProvider](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/attachment_library/services/attachment_viewer_provider.js) to give it a concrete implementation of a view (as a string of HTML) depending on the type of file to be viewed. See the documentation therein for detailed instructions on how to provide your own viewers.
+
+To see some examples, look in the `app.config` section within [/app/assets/javascripts/client/angular/app.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/client/angular/app.js), the Angular entry point to the app. In particular, look for instances of `AttachmentViewerProvider.addViewerFactory`. You'll see for example that we provide a video viewer using the [`jw-player`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/jw_player.js) directive.
