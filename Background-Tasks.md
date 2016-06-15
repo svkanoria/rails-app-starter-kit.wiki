@@ -1,0 +1,3 @@
+We provide [DelayedJob](https://github.com/collectiveidea/delayed_job) for running background jobs. For many apps, this is sufficient. However, switching to a more advanced solution such as [Sidekiq](https://github.com/mperham/sidekiq), [Resque](https://github.com/resque/resque) etc. is very easy, since the actual jobs can be written using Rails' Active Job "facade".
+
+For instructions on how to do so, see Rails' [Active Job Basics](http://guides.rubyonrails.org/active_job_basics.html) guide.
