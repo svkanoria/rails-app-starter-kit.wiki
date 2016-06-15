@@ -8,10 +8,14 @@ Unfortunately, we lose all this goodness when we switch to using Angular. Or do 
 
 We provide a set of simple directives to DRY up HTML forms, somewhat in the style of Simple Form or Formtastic. These directives can be found in the [FormBuilder](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/assets/javascripts/shared/angular/modules/form_builder) Angular module. 
 
-Their documentation sheds some light on how to work, and how to work together, but the easier way to learn how to use them is through some examples. In order of usage complexity, see the Angular views for:
+Their documentation sheds some light on how they work, and how they work together, but the easier way to learn how to use them is through some examples. In order of usage complexity, see the Angular views for:
 * [Editing a post](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/client/controllers/posts/_form.html)
 * [Editing a user](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/edit.html)
 * [Creating a new user](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/new.html)
+
+See also their corresponding Angular controllers. These supply the above views with the data they need. Look for  the actions in the brackets alongside:
+* [PostsCtrl](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/client/angular/controllers/posts_ctrl.js) (`actionEdit`, `actionUpdate`)
+* [UsersCtrl](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/angular/controllers/users_ctrl.js) (`actionEdit`, `actionUpdate`, `actionNew`, `actionCreate`)
 
 ### CSRF Protection
 
