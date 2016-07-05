@@ -24,11 +24,11 @@ We have already modified the [Devise mailer](https://github.com/svkanoria/rails-
 
 ### Adding/Removing Available Settings
 
-You may like to add/remove/modify the possible outgoing email settings that can be set via the admin UI.
+You may like to add/remove/modify the possible outgoing email settings that can be set via the admin console.
 
-These settings are built on the 'app settings' functionality provided by this starter kit, which provides a convenient way to define any application level settings required by the app, as well as create forms within the admin UI to let app admins set/change these settings. This means that:
+These settings are built on the 'app settings' functionality provided by this starter kit, which provides a convenient way to define any application level settings required by the app, as well as create forms within the admin console to let app admins set/change these settings. This means that:
 * The outgoing email settings definition can be found in the /app/models/app_settings folder, at [/app/models/app_settings/outgoing_email.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/app_settings/outgoing_email.rb) (by convention, all app settings definitions must be placed in this directory)
-* The corresponding form within the admin UI can be found in the /app/assets/javascripts/templates/admin/controller/app_settings directory, at [/app/assets/javascripts/templates/admin/controller/app_settings/outgoing_email.html](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/app_settings/outgoing_email.html) (again placed by convention; note also the similarity in the two file names)
-* An entry for the main 'App Settings' menu in the admin UI can be found in the [AppSettingsCtrl](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/angular/controllers/app_settings_ctrl.js) controller
+* The corresponding form within the admin console can be found in the /app/assets/javascripts/templates/admin/controller/app_settings directory, at [/app/assets/javascripts/templates/admin/controller/app_settings/outgoing_email.html](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/app_settings/outgoing_email.html) (again placed by convention; note also the similarity in the two file names)
+* An entry for the main 'App Settings' menu in the admin console can be found in the [AppSettingsCtrl](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/admin/angular/controllers/app_settings_ctrl.js) controller
 
 Modify the first two files as desired. You should not really need to modify the `AppSettingsCtrl` controller. It is only for completeness that we mention it above. If you wish to set/change the fallback defaults, do so in either [secrets.yml](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/secrets.yml) or, as the secrets defer (by default) to environment variables anyway, in your environment variables.
