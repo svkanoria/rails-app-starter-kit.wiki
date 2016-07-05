@@ -2,7 +2,7 @@ We include [Bootstrap](http://getbootstrap.com) as the UI framework of choice.
 
 There are several other great libraries to choose from, but we had to choose one, and this is it. Bootstrap is mature, widely used and looks good. A lot of the built in components we provide are styled to match, and rely on Bootstrap being available, so switching to another framework, or removing it altogether, will be a task!
 
-That being said, we use the SASS version of Bootstrap, so changing the look and feel to suit your needs is easy.
+That being said, we use the SASS version of Bootstrap and not the plain CSS one, so changing the look and feel to suit your needs is easy.
 
 _Note: Unlike other front-end assets, we include this as a [gem](https://github.com/twbs/bootstrap-sass), rather than through Bower, since in this case it affords us much easier integration and customization._
 
