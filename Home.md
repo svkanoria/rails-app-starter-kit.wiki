@@ -73,9 +73,9 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * Angular "mini library" for DRYing up HTML forms, and integrating with CSRF protection and with server side form validation {[[Read more|HTML Forms]]}
 * Very high level features
   * Complete file upload management (using [FineUploader](http://fineuploader.com)), attaching uploads to models, and viewing them, via a central attachment library {[[Read more|Attachment Library]]}
-  * Full featured admin console for administrators
+  * Full featured admin console for administrators {[[Read more|Admin Console]]}
   * Angular code, and a Rails "mini library" for admin controlled application settings, with multi-layered fallback on Rails secrets and environment variables
-  * Admin configurable outgoing email settings, built using the above application settings - {[[Read more|Outgoing Email]]}
+  * Admin configurable outgoing email settings, built using the above application settings {[[Read more|Outgoing Email]]}
 * Other features
   * **Multi-tenancy!!** Check out the [multi-tenant branch](https://github.com/svkanoria/rails-app-starter-kit/tree/multi-tenant) for building multi-tenant applications. Provides *all* the features the master branch provides!
   * Ready to deploy on Heroku
