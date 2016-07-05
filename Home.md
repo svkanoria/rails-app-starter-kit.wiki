@@ -54,7 +54,7 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * [Ruby](https://www.ruby-lang.org/en) 2.4, [Rails](http://rubyonrails.org) 4.2, [Angular](https://angularjs.org) 1.5
   * [Puma](http://puma.io) web server
 * Client side "low level" features
-  * Integration with the [Bootstrap](http://getbootstrap.com) UI framework {{[Read more|Bootstrap UI Framework]}}
+  * Integration with the [Bootstrap](http://getbootstrap.com) UI framework {[[Read more|Bootstrap UI Framework]]}
   * Angular based routing with [ui-router](https://angular-ui.github.io/ui-router), with helpers for authentication, role based authorization and navigation confirmation when there are unsaved form fields (works for Angular route changes, *and* when navigating to external URLs)
   * Angular based flash messages, similar to the Rails flash
   * Decorators providing useful additional functionality for Angular resources
