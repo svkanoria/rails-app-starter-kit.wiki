@@ -10,3 +10,7 @@ To reduce the application size, comment out the Bootstrap modules you don't requ
 these two files:
 * [assets/stylesheets/bootstrap-custom.scss](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/stylesheets/bootstrap-custom.scss)
 * [assets/javascripts/bootstrap-custom.js](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/bootstrap-custom.js)
+
+To understand how we break-up and organize [S]CSS files, see:
+* [/app/assets/stylesheets/client/application.scss](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/stylesheets/client/application.scss)
+* [/app/assets/stylesheets/admin/application.scss](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/stylesheets/admin/application.scss)
