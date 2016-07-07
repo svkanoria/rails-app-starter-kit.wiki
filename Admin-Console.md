@@ -8,5 +8,18 @@ So, we've structured this admin console in such a way that you can swiftly and p
 
 ## Admin Console Application Structure
 
-We have structured the admin console to be an "app within an app", so that it can be easily swapped out for any other admin console of your choice.
+We have structured the admin console to be somewhat of an "app within an app", so that it can be easily swapped out for any other admin console of your choice.
 
+On the server side, it has its own routes, its own root `Admin::ApplicationController` and views. See:
+* [/config/routes.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/routes.rb) (see the `namespace :admin` section)
+* [/app/controllers/admin/application_controller.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/admin/application_controller.rb)
+* [/app/views/admin](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/views/admin) folder
+* [/app/views/layouts/admin](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/views/layouts/admin) folder (for admin console related layouts)
+
+On the client side, it manages its own assets. See:
+* [/app/assets/javascripts/admin](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/assets/javascripts/admin) folder
+* [/app/assets/stylesheets/admin](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/assets/stylesheets/admin)
+
+_Note: Server side models and authorization policies are shared between the "client app" and the "admin app"!_
+
+Any other code that is to be shared between the two is explicitly placed with a */shared folder. These shared folders are present in several locations in the directory tree, as appropriate.
