@@ -51,7 +51,7 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
 
 * Stack
   * [Postgres](http://www.postgresql.org)
-  * [Ruby](https://www.ruby-lang.org/en) 2.4, [Rails](http://rubyonrails.org) 4.2, [Angular](https://angularjs.org) 1.5
+  * [Ruby](https://www.ruby-lang.org/en) 2.2.4, [Rails](http://rubyonrails.org) 4.2, [Angular](https://angularjs.org) 1.5
   * [Puma](http://puma.io) web server
 * Client side "low level" features
   * Integration with the [Bootstrap](http://getbootstrap.com) UI framework {[[Read more|Bootstrap UI Framework]]}
