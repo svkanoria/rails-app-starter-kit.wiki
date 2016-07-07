@@ -22,4 +22,4 @@ On the client side, it manages its own assets. See:
 
 _Note: Server side models and authorization policies are shared between the "client app" and the "admin app"!_
 
-Any other code that is to be shared between the two is explicitly placed with a */shared folder. These shared folders are present in several locations in the directory tree, as appropriate.
+Any other code that is to be shared between the two is explicitly placed within one of many */shared folders. These shared folders are present in several locations in the directory tree, as appropriate.
