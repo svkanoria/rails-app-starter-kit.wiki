@@ -63,7 +63,7 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
 * Server side "low level" features
   * Asset management using [Bower](http://bower.io) {[[Read more|Asset Management with Bower]]}
   * Global key value store for keeping track of random bits of information {[[Read more|[Strong]KeyValueStore]]}
-  * Secure API-based access for native apps
+  * Secure API-based access for native apps {[[Read more|Access From Native Apps]]}
   * Background tasks using [DelayedJob](https://github.com/collectiveidea/delayed_job) (but easily swappable with any other library) {[[Read more|Background Tasks]]}
   * Miscellaneous useful dev tools {[[Read more|Server Side Dev Tools]]}
   * Rails code testing using [RSpec](http://rspec.info) and other best practices {[[Read more|Testing]]}
