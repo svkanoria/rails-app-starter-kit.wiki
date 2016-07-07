@@ -20,6 +20,6 @@ On the client side, it manages its own assets. See:
 * [/app/assets/javascripts/admin](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/assets/javascripts/admin) folder
 * [/app/assets/stylesheets/admin](https://github.com/svkanoria/rails-app-starter-kit/tree/master/app/assets/stylesheets/admin)
 
-_Note: Server side models and authorization policies are shared between the "client app" and the "admin app"!_
+_Note: Server side models and authorization policies are shared between the "client app" and the "admin app". This is important to remember._
 
 Any other code that is to be shared between the two is explicitly placed within one of many */shared folders. These shared folders are present in several locations in the directory tree, as appropriate.
