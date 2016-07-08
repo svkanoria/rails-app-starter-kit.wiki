@@ -32,7 +32,9 @@ We'll tackle the Angular code first, and then the Rails code, by showing exactly
 * Displays the data table 
 * Located at [/app/assets/javascripts/templates/admin/controllers/users/index.html](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/admin/controllers/users/index.html).
 
-It declares a `table` element that is powered by the [`datatable`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/data_table.js) directive. Various attributes on the element set up functionality such as multi-row selection and bulk operations. The 'responsive' class makes the table responsive.
+It declares a `table` element that is powered by the [`datatable`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/directives/data_table.js) directive. Various attributes on the element set up functionality such as multi-row selection and bulk operations.
+
+Data tables by default work on all screen sizes, by the simple process of horizontal scaling. However, if you need slightly smarter responsive behaviour, add the 'responsive' class to the `table` element. We normally don't see any real benefit in this, but this feature is there if you need it.
 
 It also declares a [`query-builder`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/query_builder/directives/query_builder_directive.js) element that is linked to the data table to provide multi-condition filtering.
 
