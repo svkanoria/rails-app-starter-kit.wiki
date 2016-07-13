@@ -29,7 +29,7 @@ We'll tackle the code required, by showing exactly how such a setup is already b
 
 ### Configuring the `Post` Model
 
-We would like a post to accept a single image (*only* from the creator of the post), and also to accept zero or more files (images or anything else) contributed by users at large.
+We would like a post to accept a single 'main' image, and also accept zero or more files (images or anything else) as additional attachments.
 
 We provide a convenient DSL for declaratively specifying just these types of scenarios and constraints, which is flexible enough to handle pretty much any scenario/constraint you can come up with. The DSL is defined in [`ActsAsAttachmentOwner`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/concerns/acts_as_attachment_owner.rb), and the code is well documented.
 
