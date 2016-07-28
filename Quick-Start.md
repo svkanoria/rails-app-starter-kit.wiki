@@ -39,14 +39,11 @@ If you wish to use a different Ruby version, remember to also change it in the [
 
 1. Change the session key in [/config/initializers/session_store.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/initializers/session_store.rb) to suit your application.
 
-1. Run the Rails console, and create an admin user as follows:
+1. Add some seed data to the database:
 
-        > u = User.new email: 'some@email.com', password: 'somepassword'
-        > u.add_role :admin
-        > u.skip_confirmation!
-        > u.save!
+        $ rake db:seed
 
-   For the moment, you need to create the admin user manually. However, we will be providing some seed data soon, which will include an admin user.
+   This will create a user with email 'admin@test.com', with password 'password', give it 'admin' priveleges, and create a post on its behalf.
 
 ## Running the App (RubyMine)
 
