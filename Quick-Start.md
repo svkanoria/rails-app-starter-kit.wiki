@@ -20,8 +20,8 @@ If you wish to use a different Ruby version, remember to also change it in the [
    for help.
 
 1. Create two databases named as follows, or edit [/config/database.yml](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/database.yml) to suit your needs, and then create the appropriate databases:
-   * rails-app-starter-kit_development (for developing)
-   * rails-app-starter-kit_test (for testing)
+   * rask-dev (for developing)
+   * rask-test (for testing)
 
    Also change the production database details, either now, or before you wish to push your app to production. If you use Heroku, these details will be overridden anyway, but its still good to change them, for completeness.
 
