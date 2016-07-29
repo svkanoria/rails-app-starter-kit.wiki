@@ -14,7 +14,7 @@ We've not only provided the plugin as a standard feature, but also integrated it
 
 ## Screenshot
 
-![datatable screenshot](https://s3.amazonaws.com/rask-wiki/datatable-screenshot.jpg)
+![datatable screenshot](https://s3.amazonaws.com/bws-rask-wiki/datatable-screenshot.jpg)
 
 ## Setup and Usage
 
