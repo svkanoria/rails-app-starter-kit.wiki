@@ -6,7 +6,7 @@ In fact, these settings *do* fall back on Rails secrets, which in turn (by defau
 
 ## Screenshot
 
-![Outgoing email settings screenshot](https://s3.amazonaws.com/rask-wiki/outgoing-email-settings-screenshot.jpg)
+![Outgoing email settings screenshot](https://s3.amazonaws.com/bws-rask-wiki/outgoing-email-settings-screenshot.jpg)
 
 ## Setup and Usage
 
