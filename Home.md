@@ -8,13 +8,19 @@ Please treat any data (posts, users etc.) as transient, since these may be clean
 
 The app's admin console can be accessed at:
 
-http://rails-app-starter-kit.herokuapp.com/admin/
+http://rails-app-starter-kit.herokuapp.com/admin
 
 To access the admin console, sign in with the following credentials:
-* Email: admin@rails-app-starter-kit.com
-* Password: admin123
+* Email: admin@test.com
+* Password: password
+
+To see i18n and l10n (to Hindi) at work, append '/hi' to the above URLs.
 
 For accessing via native apps, the app access token is z23498f58959thf85. See the [[Access From Native Apps|Access From Native Apps]] page for details. To simulate sending requests from a native app, you can use something like [Postman](https://www.getpostman.com) on your PC or browser.
+
+_Everything in the demo is standard functionality!_
+
+[[Quick Start|Quick Start]]
 
 ## Introduction
 
@@ -32,10 +38,11 @@ After all, the wiring is just *one* of the bits of boilerplate code that develop
 * file uploading and attachment management
 * an admin console for app admins
 * secure API access via native apps
+* I18n
  
 ...and so on.
 
-Additionally, there could be bits of useful functionality such as searchable and sortable AJAX based data tables, DSLs for DRYing up the code, to name a few. 
+Additionally, there could be bits of useful functionality such as searchable and sortable AJAX based data tables, DSLs for DRYing up boiler plate code, to name a few. 
 
 We've built in *all* of the above and much more into the starter kit! Our mission is to give you *as much boiler plate code as possible*, so that you can focus on just your business logic.
 
@@ -56,13 +63,13 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
 * Client side "low level" features
   * Integration with the [Bootstrap](http://getbootstrap.com) UI framework {[[Read more|Bootstrap UI Framework]]}
   * Angular based routing with [ui-router](https://angular-ui.github.io/ui-router), with helpers for authentication, role based authorization and navigation confirmation when there are unsaved form fields (works for Angular route changes, *and* when navigating to external URLs)
-  * Angular based flash messages, similar to the Rails flash
+  * Angular based flash messages, similar to the Rails `flash`
   * Decorators providing useful additional functionality for Angular resources
-  * A bunch of useful directives
+  * A bunch of useful directives for UI elements and for extending Angular's own functionality
   * Angular and JS code testing using [Teaspoon](https://github.com/modeset/teaspoon) {[[Read more|Testing]]}
 * Server side "low level" features
   * Asset management using [Bower](http://bower.io) {[[Read more|Asset Management with Bower]]}
-  * Global key value store for keeping track of random bits of information {[[Read more|[Strong]KeyValueStore]]}
+  * Global key value store, for keeping track of random bits of persistent information without having to create ActiveRecord models {[[Read more|[Strong]KeyValueStore]]}
   * Secure API-based access for native apps {[[Read more|Access From Native Apps]]}
   * Background tasks using [DelayedJob](https://github.com/collectiveidea/delayed_job) (but easily swappable with any other library) {[[Read more|Background Tasks]]}
   * Miscellaneous useful dev tools {[[Read more|Server Side Dev Tools]]}
@@ -76,6 +83,7 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * Full featured admin console for administrators {[[Read more|Admin Console]]}
   * Angular code, and a Rails "mini library" for admin controlled application settings, with multi-layered fallback on Rails secrets and environment variables
   * Admin configurable outgoing email settings, built using the above application settings {[[Read more|Outgoing Email]]}
+  * Complete i18n (across the Rails and Angular code, including all Angular directives), and sample Hindi l10n {{[Read More|I18n]}}
 * Other features
   * **Multi-tenancy!!** Check out the [multi-tenant branch](https://github.com/svkanoria/rails-app-starter-kit/tree/multi-tenant) for building multi-tenant applications. Provides *all* the features the master branch provides!
   * Ready to deploy on Heroku
