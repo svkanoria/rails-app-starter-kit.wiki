@@ -19,7 +19,7 @@ From your native app, you must then send this token with each request, thru the 
 By default, the app is configured to support authentication via third party providers. If you don't need this functionality, do the following:
 
 * Comment out the `:omniauthable ...` line in [/app/models/user.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/user.rb)
-* Comment out the `controllers: ...` line with the `devise_for` directive in [/config/routes.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/routes.rb)
+* Comment out the `omniauth_callbacks: 'users/omniauth_callbacks'` line within the `devise_for` blocks in [/config/routes.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/routes.rb)
 
 To allow authentication via Facebook, create a Facebook app if you haven't already, and set the following environment variables:
 
