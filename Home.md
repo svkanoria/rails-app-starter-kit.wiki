@@ -83,7 +83,7 @@ If all this sounds a bit abstract, it'll become evident as you read through the 
   * Full featured admin console for administrators {[[Read more|Admin Console]]}
   * Angular code, and a Rails "mini library" for admin controlled application settings, with multi-layered fallback on Rails secrets and environment variables
   * Admin configurable outgoing email settings, built using the above application settings {[[Read more|Outgoing Email]]}
-  * Complete i18n (across the Rails and Angular code, including all Angular directives), and sample Hindi l10n {{[Read More|I18n]}}
+  * Complete i18n (across the Rails and Angular code, including all Angular directives), and sample Hindi l10n {[[Read More|I18n]]}
 * Other features
   * **Multi-tenancy!!** Check out the [multi-tenant branch](https://github.com/svkanoria/rails-app-starter-kit/tree/multi-tenant) for building multi-tenant applications. Provides *all* the features the master branch provides!
   * Ready to deploy on Heroku
