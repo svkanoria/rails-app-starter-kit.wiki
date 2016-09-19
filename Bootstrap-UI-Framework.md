@@ -4,7 +4,7 @@ There are several other great libraries to choose from, but we had to choose one
 
 That being said, we use the SASS version of Bootstrap and not the plain CSS one, so changing the look and feel to suit your needs is easy.
 
-_Note: Unlike other front-end assets, we include this as a [gem](https://github.com/twbs/bootstrap-sass), rather than through Bower, since in this case it affords us much easier integration and customization._
+_NOTE: Unlike other front-end assets, we include this as a [gem](https://github.com/twbs/bootstrap-sass), rather than through Bower, since in this case it affords us much easier integration and customization._
 
 To reduce the application size, comment out the Bootstrap modules you don't require in
 these two files:
