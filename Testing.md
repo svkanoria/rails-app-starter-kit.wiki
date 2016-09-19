@@ -34,4 +34,4 @@ Authorization policy tests are placed in the [/spec/policies](https://github.com
 
 We use [Teaspoon](https://github.com/modeset/teaspoon for more information) (which itself supports several test frameworks - Jasmine, Mocha and QUnit) for JS and Angular code testing. 
 
-_Note: We are using an old version (~0.8.x) of Teaspoon. As of writing, the newest version has gone well beyond 1.x. Keep this in mind when you read its documentation._
+_NOTE: We are using an old version (~0.8.x) of Teaspoon. As of writing, the newest version has gone well beyond 1.x. Keep this in mind when you read its documentation._
