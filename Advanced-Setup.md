@@ -47,7 +47,7 @@ To set up outgoing email, set the following environment variables:
 
 The `APPLICATION_HOST` variable is required for development and production. The others are only required in production. You need only set them in development if you want to send real emails in development.
 
-In fact, the SMTP settings can even be supplied via the admin UI, so strictly speaking the `SMTP_XXX environment variables need not be set. However, it is probably a good idea to set them anyway since they become the fallback in case the admin does not supply them.
+In fact, the SMTP settings can even be supplied via the admin UI, so strictly speaking the `SMTP_XXX` environment variables need not be set. However, it is probably a good idea to set them anyway since they become the fallback in case the admin does not supply them.
 
 ## Attachment Library
 
