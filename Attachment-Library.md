@@ -19,7 +19,7 @@ We provide a full featured, flexible solution right out of the box!
 
 Of the above, you only really need to use the DSL, and the `attachment-drop` and `attachment-viewer` directives.
 
-_Note: We use [JWPlayer](https://www.jwplayer.com), an HTML5 and Flash based video player for playing back video attachments. If you're not developing an open-source application, a license must be purchased. However, if you don't wish to do so, you can easily replace it with your own._
+_NOTE: We use [JWPlayer](https://www.jwplayer.com), an HTML5 and Flash based video player for playing back video attachments. If you're not developing an open-source application, a license must be purchased. However, if you don't wish to do so, you can easily replace it with your own._
 
 ## Setup and Usage
 
