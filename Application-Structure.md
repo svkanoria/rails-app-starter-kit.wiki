@@ -45,6 +45,8 @@ The starter kit's application structure is similar to a standard Rails app, with
          |- layouts
              |- admin (all admin layouts)
              |- shared (all layouts common to main and admin app)
+    public
+     |- locales (l10n files for Angular code)
     spec (contains all tests)
      |- support (utility stuff for testing)
      |- javascripts (contains all JS and Angular tests)
