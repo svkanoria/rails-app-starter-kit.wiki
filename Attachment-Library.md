@@ -25,7 +25,7 @@ _NOTE: We use [JWPlayer](https://www.jwplayer.com), an HTML5 and Flash based vid
 
 Lets say you want to be able to attach files to posts.
 
-_Note: Lets assume that you already have a Rails [`Post`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/post.rb) model, and an Angular [view](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/client/controllers/posts/edit.html) for editing posts (where you will let users attach files to the post being edited), and of course a [controller](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/client/angular/controllers/posts_ctrl.js) powering this view._
+_NOTE: Lets assume that you already have a Rails [`Post`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/post.rb) model, and an Angular [view](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/templates/client/controllers/posts/edit.html) for editing posts (where you will let users attach files to the post being edited), and of course a [controller](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/client/angular/controllers/posts_ctrl.js) powering this view._
 
 We'll tackle the code required, by showing exactly how such a setup is already built into the starter kit.
 
