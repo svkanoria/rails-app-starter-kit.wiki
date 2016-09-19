@@ -17,6 +17,8 @@ We provide a full featured, flexible solution right out of the box!
 * The user can continue to use and navigate through the application while files are uploading
 * AWS [S3](https://aws.amazon.com/s3) storage support out of the box, with chunked and resumable uploading, and protected access via AWS's [CloudFront](https://aws.amazon.com/cloudfront) CDN (can be easily extended to support different/additional backing stores and CDNs)
 
+Of the above, you only really need to use the DSL, and the `attachment-drop` and `attachment-viewer` directives.
+
 _Note: We use [JWPlayer](https://www.jwplayer.com), an HTML5 and Flash based video player for playing back video attachments. If you're not developing an open-source application, a license must be purchased. However, if you don't wish to do so, you can easily replace it with your own._
 
 ## Setup and Usage
