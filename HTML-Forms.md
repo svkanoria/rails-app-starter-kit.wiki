@@ -25,7 +25,7 @@ A benefit of using something like Angular is that you can have snappy client sid
 
 We provide a very simple way for Angular forms to integrate with server side validation, such as adding the `ng-invalid` classes, and displaying the errors returned from the server, for the affected form fields.
 
-_Note: We could have used Angular's built-in `ng-messages` functionality, and eventually we will get around to it. However, for now we have our own 'homegrown' implementation which is what it is._
+_NOTE: We could have used Angular's built-in `ng-messages` functionality, and eventually we will get around to it. However, for now we have our own 'homegrown' implementation which is what it is._
 
 This integration requires no change on the server side. It works via the [`fb-errors`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/form_builder/directives/fb_errors.js) directive, which can be used standalone, or together with the [`fb-field`](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/assets/javascripts/shared/angular/modules/form_builder/directives/fb_field.js) directive. Both these directives are part of the FormBuilder Angular module.
 
