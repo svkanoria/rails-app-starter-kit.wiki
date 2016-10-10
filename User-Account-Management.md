@@ -26,10 +26,16 @@ See the [[Advanced Setup|Advanced Setup#authentication-via-third-party-providers
 
 ### Authentication via Other Providers
 
-See the [Devise wiki] for how to integrate other providers. This is to be done along the same lines as integrating Facebook and Google, and since we provide these two integrations out of the box, much of the code required therein is already present. The relevant files are:
+See the [Devise wiki](https://github.com/plataformatec/devise/wiki/OmniAuth%3A-Overview) for how to integrate other providers. This is to be done along the same lines as integrating Facebook and Google, and since we provide these two integrations out of the box, much of the code required therein is already present. The relevant files are:
 * [/config/routes.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/config/routes.rb)
 * [/app/controllers/omniauth_callbacks_controller.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/controllers/omniauth_callbacks_controller.rb)
 * [/app/models/user.rb](https://github.com/svkanoria/rails-app-starter-kit/blob/master/app/models/user.rb)
+
+### Additional Features
+
+Out of the box, we provide settings via the 'App Settings' menu item in the admin console to do the following:
+* Disable user registration (i.e. force user accounts to be created upon request by admins only)
+* Force users to sign in before they can access the app at all
 
 ## Authorization
 
